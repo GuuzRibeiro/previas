@@ -4,233 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Splash Eventos · Buffet infantil, festas e corporativo em Passos (prévia)</title>
-<meta name="description" content="Prévia de demonstração de página para o Splash Eventos, em Passos/MG.">
+<title>Splash Buffet · Festas e eventos em Passos, MG (prévia)</title>
+<meta name="description" content="Prévia de demonstração de site para o Splash Buffet em Passos, MG.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#10324a; --ink-2:#3f5f74; --sky:#e9f8fb; --aqua:#14b8c8; --aqua-d:#0a8fa0;
-    --coral:#ff6b5c; --sun:#ffc93c; --lilac:#8f7bff; --paper:#fffdf8; --line:#d8ecf1;
-    --r:22px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Nunito",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
-  a{color:inherit}
-  .wrap{width:min(1120px,92vw);margin-inline:auto}
+:root{--orange:#d9772b;--orange-d:#b9601c;--orange-l:#f6d9bd;--cream:#fbf4e8;--ink:#141414;--ink-2:#3d3a36;--navy:#1c2a4d;--navy-2:#26375f;--line:#eadfcd;--wa:#25D366;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.ic{width:22px;height:22px;flex:none}
+.bi{width:20px;height:20px;flex:none}
+.demo{background:var(--ink);color:#f3ece0;font-size:13px;text-align:center;padding:9px 14px}
+.demo b{background:var(--orange);color:#fff;font-size:11px;letter-spacing:.08em;padding:2px 8px;border-radius:99px;margin-right:8px}
+header{position:sticky;top:0;z-index:40;background:rgba(251,244,232,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s,background .3s}
+header.scrolled{box-shadow:0 8px 30px -18px rgba(20,20,20,.35);background:rgba(255,255,255,.92)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.badge{width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 0 0 3px var(--cream),0 0 0 4px var(--ink);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.logo:hover .badge{transform:rotate(-12deg) scale(1.06)}
+.badge span{font-family:Pacifico,cursive;font-size:14px;line-height:1;margin-top:-4px}
+.badge small{display:block;font-size:6.5px;letter-spacing:.28em;font-weight:600;margin-top:3px}
+.wordmark{font-family:Pacifico,cursive;font-size:26px;line-height:1}
+.wordmark small{display:block;font-family:Inter,sans-serif;font-size:10.5px;letter-spacing:.32em;font-weight:600;color:var(--orange-d);margin-top:6px}
+nav ul{display:flex;gap:26px;list-style:none;margin-left:auto;font-size:15px;font-weight:500}
+nav ul a{position:relative;padding:6px 0}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav ul a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;border-radius:99px;padding:14px 24px;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -12px rgba(37,211,102,.8)}
+.btn-wa:hover{box-shadow:0 18px 34px -12px rgba(37,211,102,.9)}
+.btn-ghost{border:1.5px solid var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:11px 18px;font-size:14px}
 
-  .demo{background:#10324a;color:#fff;font-size:13.5px;text-align:center;padding:9px 14px;font-weight:700;letter-spacing:.01em}
-  .demo span{background:var(--sun);color:#10324a;border-radius:999px;padding:1px 8px;margin-right:6px;font-size:12px}
+/* hero */
+.hero{position:relative;background:var(--cream);overflow:hidden;padding:72px 0 110px}
+.hero::before{content:"";position:absolute;inset:0;opacity:.55;background-image:linear-gradient(var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px);background-size:100% 34px,68px 68px,68px 68px;background-position:0 0,0 0,34px 34px;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 60%);mask-image:linear-gradient(90deg,transparent 0%,#000 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:7px 14px 7px 8px;border-radius:99px;font-size:14px;font-weight:500}
+.pill .st{display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:#fff;border-radius:99px;padding:3px 10px;font-weight:600}
+.pill .st svg{width:14px;height:14px;color:#ffc14d;fill:#ffc14d}
+.hero h1{font-size:clamp(44px,6.4vw,80px);font-weight:800;margin:22px 0 22px}
+.hl{position:relative;color:var(--orange);white-space:nowrap}
+.hl svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.36em;overflow:visible}
+.hl path{fill:none;stroke:var(--orange);stroke-width:6;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.2s .5s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lead{font-size:18.5px;color:var(--ink-2);max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 38px}
+.facts{display:flex;gap:28px;flex-wrap:wrap}
+.facts div{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-2)}
+.facts .ic{color:var(--orange-d)}
+.facts b{display:block;color:var(--ink);font-size:15px}
+.art{position:relative;aspect-ratio:1/1.02}
+.poster{position:absolute;inset:4% 6% 2% 4%;background:var(--orange);border-radius:36px;color:#fbeee0;overflow:hidden;box-shadow:0 40px 80px -40px rgba(185,96,28,.8);transform:rotate(2.5deg);transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+.art:hover .poster{transform:rotate(0deg) scale(1.01)}
+.poster .txt{position:absolute;left:9%;bottom:9%;right:9%}
+.poster .txt small{font-size:12px;letter-spacing:.3em;font-weight:600;opacity:.85}
+.poster .txt strong{display:block;font-family:'Bricolage Grotesque';font-size:clamp(30px,3.6vw,46px);line-height:1;margin:8px 0 10px;letter-spacing:-.02em}
+.poster .txt span{font-size:15px;opacity:.9}
+.balloons{position:absolute;left:0;right:0;top:0;height:62%}
+.b{position:absolute;transform-origin:50% 100%}
+.b svg{width:100%;height:auto}
+.b1{left:12%;top:10%;width:26%;animation:float 6s ease-in-out infinite}
+.b2{left:40%;top:2%;width:30%;animation:float 7s -2s ease-in-out infinite}
+.b3{left:70%;top:14%;width:22%;animation:float 6.5s -4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-16px) rotate(3deg)}}
+.chipf{position:absolute;background:#fff;border-radius:18px;padding:12px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 22px 40px -22px rgba(20,20,20,.45);font-size:14px;font-weight:600;animation:bob 5s ease-in-out infinite}
+.chipf small{display:block;font-weight:500;color:#6d675f;font-size:12px}
+.chipf .ic{color:var(--orange-d)}
+.chipf.c1{left:-2%;bottom:20%}
+.chipf.c2{right:-1%;top:12%;animation-delay:-2.5s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.confetti i{position:absolute;width:9px;height:9px;border-radius:2px;opacity:.9;animation:fall 9s linear infinite}
+@keyframes fall{0%{transform:translateY(-30px) rotate(0)}100%{transform:translateY(520px) rotate(540deg)}}
 
-  header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .logo{display:flex;align-items:center;gap:10px;font-family:"Baloo 2";font-weight:800;font-size:26px;text-decoration:none;letter-spacing:-.01em}
-  .logo i{width:34px;height:34px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--aqua),var(--lilac));display:inline-block;transform:rotate(-45deg)}
-  .logo small{display:block;font-family:"Nunito";font-weight:700;font-size:11px;color:var(--ink-2);letter-spacing:.14em;text-transform:uppercase;margin-top:-6px}
-  .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:700;font-size:15px}
-  .nav ul a{text-decoration:none;opacity:.8}
-  .nav ul a:hover{opacity:1}
-  .btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:14px 24px;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-wa{background:var(--coral);color:#fff;box-shadow:0 10px 24px -10px var(--coral)}
-  .btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
-  .btn svg{width:20px;height:20px}
-  .nav .btn{padding:10px 18px;font-size:14px}
+/* marquee */
+.marquee{background:var(--navy);color:#fbeee0;overflow:hidden;padding:18px 0;transform:rotate(-1.4deg);margin:-34px -2% 0;width:104%;position:relative;z-index:2}
+.track{display:flex;gap:42px;width:max-content;animation:slide 32s linear infinite;font-family:'Bricolage Grotesque';font-size:22px;font-weight:700}
+.track span{display:flex;align-items:center;gap:42px;white-space:nowrap}
+.track span::after{content:"✦";color:var(--orange)}
+@keyframes slide{to{transform:translateX(-50%)}}
 
-  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky),var(--paper))}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0 96px}
-  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-weight:700;font-size:14px;color:var(--ink-2)}
-  .pill b{background:var(--sun);color:var(--ink);border-radius:999px;padding:2px 8px}
-  .hero h1{font-size:clamp(44px,6.4vw,78px);margin:20px 0 18px;letter-spacing:-.02em}
-  .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--aqua),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p.lead{font-size:19px;color:var(--ink-2);max-width:520px;margin:0 0 30px}
-  .ctas{display:flex;flex-wrap:wrap;gap:12px}
-  .facts{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
-  .facts div{font-size:14px;color:var(--ink-2);font-weight:700}
-  .facts strong{display:block;font-family:"Baloo 2";font-size:28px;color:var(--ink);line-height:1}
+section{padding:110px 0}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--orange-d)}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor}
+.h2{font-size:clamp(34px,4.4vw,56px);font-weight:800;margin:14px 0 16px}
+.sub{color:var(--ink-2);font-size:17.5px;max-width:600px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px 30px 30px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;overflow:hidden}
+.card::after{content:"";position:absolute;right:-60px;top:-60px;width:150px;height:150px;border-radius:50%;background:var(--orange-l);opacity:0;transform:scale(.4);transition:all .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(28,42,77,.45);border-color:transparent}
+.card:hover::after{opacity:.55;transform:scale(1)}
+.card .icb{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:var(--cream);color:var(--orange-d);margin-bottom:24px;transition:transform .5s cubic-bezier(.3,1.6,.5,1),background .3s,color .3s;position:relative;z-index:1}
+.card .icb .ic{width:28px;height:28px}
+.card:hover .icb{transform:rotate(-10deg) scale(1.08);background:var(--orange);color:#fff}
+.card h3{font-size:25px;margin-bottom:10px;position:relative;z-index:1}
+.card p{color:var(--ink-2);font-size:15.5px;position:relative;z-index:1}
+.card ul{list-style:none;margin:20px 0 24px;display:grid;gap:9px;font-size:14.5px;position:relative;z-index:1}
+.card li{display:flex;gap:10px;align-items:flex-start}
+.card li .ic{width:18px;height:18px;color:var(--wa);margin-top:3px}
+.price{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:18px;font-size:14px;font-weight:600;color:var(--orange-d);position:relative;z-index:1}
+.price a{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.price a .ic{width:18px;height:18px;transition:transform .3s}
+.card:hover .price a .ic{transform:translateX(4px)}
 
-  .art{position:relative;aspect-ratio:1/1;max-width:460px;justify-self:center;width:100%}
-  .blob{position:absolute;inset:6%;border-radius:42% 58% 55% 45%/50% 45% 55% 50%;background:linear-gradient(140deg,var(--aqua),#5fd8e3 45%,var(--lilac));box-shadow:0 30px 60px -30px rgba(16,50,74,.6)}
-  .art svg{position:absolute;inset:0;width:100%;height:100%}
-  .float{animation:float 6s ease-in-out infinite}
-  .float.d2{animation-delay:-2s}.float.d3{animation-delay:-4s}
-  @keyframes float{50%{transform:translateY(-10px)}}
-  @media (prefers-reduced-motion:reduce){.float{animation:none}}
-  .wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;color:var(--paper)}
+.estrutura{background:var(--navy);color:#f3ede3;position:relative;overflow:hidden}
+.estrutura::before{content:"";position:absolute;inset:0;opacity:.07;background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:100% 34px,68px 68px,68px 68px;background-position:0 0,0 0,34px 34px}
+.estrutura .wrap{position:relative}
+.estrutura .kicker{color:#f2a866}
+.estrutura .sub{color:#c6cbd8}
+.grid-e{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px}
+.grid-e div{background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:28px 24px;transition:transform .35s,background .35s}
+.grid-e div:hover{transform:translateY(-6px);background:#2e4170}
+.grid-e .ic{width:30px;height:30px;color:#f2a866;margin-bottom:18px}
+.grid-e b{display:block;font-family:'Bricolage Grotesque';font-size:21px;margin-bottom:6px}
+.grid-e span{font-size:14.5px;color:#c6cbd8}
 
-  section{padding:90px 0}
-  .kicker{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:12.5px;color:var(--aqua-d)}
-  .h2{font-size:clamp(34px,4.4vw,52px);margin:10px 0 14px;letter-spacing:-.015em}
-  .sub{color:var(--ink-2);font-size:18px;max-width:600px;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:30px;height:2px;background:repeating-linear-gradient(90deg,var(--orange) 0 10px,transparent 10px 18px);transform:scaleX(0);transform-origin:left;transition:transform 1.4s .3s cubic-bezier(.6,0,.2,1)}
+.steps.in::before{transform:scaleX(1)}
+.step{position:relative;text-align:center;padding:0 10px}
+.step .n{width:60px;height:60px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;background:var(--ink);color:#fff;font-family:'Bricolage Grotesque';font-weight:800;font-size:22px;box-shadow:0 0 0 8px #fff;position:relative;z-index:1}
+.step:nth-child(2) .n{background:var(--orange)}
+.step:nth-child(3) .n{background:var(--navy)}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{color:var(--ink-2);font-size:15.5px}
 
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 26px 28px;position:relative;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
-  .card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(16,50,74,.45)}
-  .card .ic{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin-bottom:20px}
-  .card .ic svg{width:32px;height:32px}
-  .card h3{font-size:26px;margin-bottom:8px}
-  .card p{margin:0 0 18px;color:var(--ink-2)}
-  .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-weight:700;font-size:15px}
-  .card li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:10px;vertical-align:middle;opacity:.5}
-  .c1 .ic{background:#fff0ee;color:var(--coral)}
-  .c2 .ic{background:#efedff;color:var(--lilac)}
-  .c3 .ic{background:#e3f7fa;color:var(--aqua-d)}
-  .card .price{margin-top:22px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink-2);font-weight:700}
+.cta-band{position:relative;overflow:hidden;background:var(--orange);color:#fff;border-radius:34px;padding:56px 60px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.cta-band h2{font-size:clamp(30px,3.6vw,46px);font-weight:800;max-width:560px}
+.cta-band p{opacity:.9;margin-top:10px;font-size:17px}
+.cta-band .btn{background:#fff;color:var(--ink);position:relative;z-index:1}
+.cta-band .btn .bi{color:var(--wa)}
+.cta-band .bal{position:absolute;right:30%;top:-20px;width:90px;opacity:.35;animation:float 7s ease-in-out infinite}
 
-  .estrutura{background:var(--ink);color:#fff;border-radius:36px;margin:0 auto;width:min(1180px,96vw);position:relative;overflow:hidden}
-  .estrutura .kicker{color:var(--sun)}
-  .estrutura .sub{color:#b9d3df}
-  .estrutura::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,200,.45),transparent 70%)}
-  .grid-e{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;position:relative;z-index:1}
-  .grid-e div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
-  .grid-e b{display:block;font-family:"Baloo 2";font-size:20px;margin:10px 0 4px}
-  .grid-e span{color:#b9d3df;font-size:14.5px}
-  .grid-e svg{width:28px;height:28px;color:var(--sun)}
+.local{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;margin-top:50px}
+.box{background:var(--cream);border-radius:var(--r);padding:36px}
+.box h3{font-size:26px;margin-bottom:18px}
+.row{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px;font-size:15.5px}
+.row .ic{color:var(--orange-d);margin-top:2px}
+.hours{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.hours div{display:flex;justify-content:space-between;padding:9px 12px;border-radius:12px;font-size:15px}
+.hours div.today{background:#fff;font-weight:600;box-shadow:0 6px 18px -12px rgba(0,0,0,.3)}
+.hours div.today span:first-child::after{content:" · hoje";color:var(--orange-d);font-weight:600}
+.box .btn{margin-top:22px}
+.map{border-radius:var(--r);overflow:hidden;min-height:380px;position:relative;background:#e9e3d8;border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85)}
+.gm-btn{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--ink);box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.gm-btn .bi{color:#4285F4}
 
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;counter-reset:s}
-  .step{padding:28px;border-radius:var(--r);background:linear-gradient(180deg,#fff,var(--sky));border:1px solid var(--line)}
-  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--sun);font-family:"Baloo 2";font-size:24px;font-weight:800;margin-bottom:16px}
-  .step h3{font-size:23px;margin-bottom:6px}
-  .step p{margin:0;color:var(--ink-2)}
+footer{background:var(--ink);color:#bdb6aa;padding:44px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .wordmark{color:#fff;font-size:24px}
+footer .wordmark small{color:#f2a866}
 
-  .cta-band{background:linear-gradient(110deg,var(--coral),#ff8f6b 50%,var(--sun));color:#fff;border-radius:32px;padding:54px 48px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
-  .cta-band h2{font-size:clamp(30px,4vw,46px);max-width:560px}
-  .cta-band p{margin:10px 0 0;font-weight:700;opacity:.95}
-  .cta-band .btn{background:#fff;color:var(--ink)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.75);transition:transform .3s}
+.fab .bi{width:32px;height:32px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite;z-index:-1}
+.fab:hover{transform:scale(1.08)}
+.fab .tip{position:absolute;right:76px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:9px 14px;border-radius:12px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);opacity:0;transform:translateX(8px);transition:all .3s;pointer-events:none}
+.fab:hover .tip{opacity:1;transform:none}
+@keyframes ping{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.7);opacity:0}}
 
-  .local{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;margin-top:40px}
-  .box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px}
-  .box h3{font-size:24px;margin-bottom:12px}
-  .box p{margin:0 0 6px;color:var(--ink-2)}
-  .hours{display:grid;gap:8px;margin-top:6px}
-  .hours div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:8px;font-weight:700}
-  .hours span:last-child{color:var(--ink-2);font-weight:600}
-  .map{border-radius:var(--r);background:
-      radial-gradient(circle at 52% 46%,var(--coral) 0 9px,#fff 10px 15px,transparent 16px),
-      repeating-linear-gradient(90deg,transparent 0 58px,rgba(16,50,74,.07) 58px 60px),
-      repeating-linear-gradient(0deg,transparent 0 58px,rgba(16,50,74,.07) 58px 60px),
-      linear-gradient(135deg,#dff5f8,#eef0ff);
-    min-height:260px;position:relative;display:flex;align-items:flex-end;padding:20px;border:1px solid var(--line)}
-  .map .btn{background:#fff;color:var(--ink);box-shadow:0 10px 20px -12px rgba(16,50,74,.5)}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+[data-reveal].in{opacity:1;transform:none}
 
-  footer{padding:46px 0 60px;color:var(--ink-2);font-size:14px;border-top:1px solid var(--line);margin-top:90px}
-  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-
-  .fab{position:fixed;right:18px;bottom:18px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px -10px rgba(0,0,0,.45)}
-  .fab svg{width:30px;height:30px;color:#fff}
-
-  @media (max-width:900px){
-    .nav ul{display:none}
-    .hero .wrap{grid-template-columns:1fr;padding:48px 0 80px}
-    .art{max-width:340px;order:-1}
-    .cards,.steps{grid-template-columns:1fr}
-    .grid-e{grid-template-columns:1fr 1fr}
-    .local{grid-template-columns:1fr}
-    section{padding:64px 0}
-    .estrutura{border-radius:26px}
-    .estrutura .wrap{padding:0 6px}
-    .cta-band{padding:38px 26px}
-  }
-  @media (max-width:480px){
-    .grid-e{grid-template-columns:1fr}
-    .nav .btn span{display:none}
-    .hero p.lead{font-size:17px}
-  }
+@media (max-width:960px){
+  nav ul{display:none}
+  .nav .btn{margin-left:auto}
+  .hero{padding:44px 0 90px}
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .art{max-width:440px;width:100%;margin:0 auto}
+  .cards,.steps{grid-template-columns:1fr}
+  .steps::before{display:none}
+  .grid-e{grid-template-columns:1fr 1fr}
+  .local{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start;padding:40px 30px}
+  section{padding:80px 0}
+}
+@media (max-width:560px){
+  .wordmark{font-size:22px}
+  .wordmark small{letter-spacing:.22em}
+  .nav .btn span{display:none}
+  .nav .btn{padding:12px}
+  .grid-e{grid-template-columns:1fr}
+  .facts{gap:18px}
+  .chipf.c1{left:0}.chipf.c2{right:0}
+  .lead{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  [data-reveal]{opacity:1;transform:none}
+  .hl path{stroke-dashoffset:0}
+  .steps::before{transform:none}
+}
 </style>
 </head>
 <body>
-
-<div class="demo"><span>PRÉVIA</span>Prévia de demonstração feita por Gui, designer. Não é o site oficial.</div>
-
+<div class="demo"><b>PRÉVIA</b>Prévia de demonstração feita por Gui, designer. Não é o site oficial.</div>
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#topo"><i></i><div>Splash<small>Eventos · Passos</small></div></a>
-    <ul>
+    <a class="logo" href="#topo" aria-label="Splash Buffet">
+      <span class="badge"><span>Splash<small>BUFFET</small></span></span>
+      <span class="wordmark">Splash<small>BUFFET · PASSOS</small></span>
+    </a>
+    <nav><ul>
       <li><a href="#festas">Festas</a></li>
       <li><a href="#estrutura">Estrutura</a></li>
       <li><a href="#como">Como reservar</a></li>
       <li><a href="#local">Onde fica</a></li>
-    </ul>
-    <a class="btn btn-wa" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Eventos." target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
-      <span>Consultar data</span>
-    </a>
+    </ul></nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Buffet." target="_blank" rel="noopener" aria-label="Consultar data no WhatsApp"><svg class="bi wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar data</span></a>
   </div>
 </header>
 
 <main id="topo">
-  <section class="hero" style="padding:0">
+  <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill"><b>★ 4,7</b> 219 avaliações no Google</span>
-        <h1>A festa vira <em>lembrança</em> de família.</h1>
-        <p class="lead">Buffet infantil, festas particulares e eventos corporativos num espaço pensado pra criançada brincar e pros adultos aproveitarem junto. Em Passos, MG.</p>
-        <div class="ctas">
-          <a class="btn btn-wa" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Eventos." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
-            Ver datas pelo WhatsApp
-          </a>
+        <span class="pill" data-reveal><span class="st"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><span data-count="4.7">4,7</span></span>219 avaliações no Google</span>
+        <h1 data-reveal style="--d:.08s">A festa vira <span class="hl">lembrança<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 70 4, 150 4, 296 12"/></svg></span> de família.</h1>
+        <p class="lead" data-reveal style="--d:.16s">Salão de festas com espaço kids em Passos, MG. Aniversário infantil, festas particulares e eventos da empresa, com conforto e diversão pra você e seus convidados.</p>
+        <div class="ctas" data-reveal style="--d:.24s">
+          <a class="btn btn-wa" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Buffet." target="_blank" rel="noopener"><svg class="bi wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Ver datas no WhatsApp</a>
           <a class="btn btn-ghost" href="#festas">Conhecer as festas</a>
         </div>
-        <div class="facts">
-          <div><strong>3</strong>tipos de evento</div>
-          <div><strong>Ter a Sáb</strong>atendimento</div>
-          <div><strong>Acessível</strong>entrada e banheiro</div>
+        <div class="facts" data-reveal style="--d:.32s">
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.015a3 3 0 0 1 .836 3.216" /> <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /> <path d="M15 2h.01" /> <path d="M21 16h.01" /> <path d="M22 11.764a3 3 0 0 0-4.246.247" /> <path d="M22 7h.01" /> <path d="M3.828 15.828 8.13 20.13" /> <path d="m5.46 11.462 7.001 7" /> <path d="M6 3h.01" /> <path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg><span><b>3 tipos</b>de evento</span></div>
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></svg><span><b>Ter a sáb</b>atendimento</span></div>
+          <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /> <path d="M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" /> <path d="M4.24 14.5a5 5 0 0 0 6.88 6" /> <path d="m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" /> <circle cx="16" cy="4" r="1" fill="currentColor" /></svg><span><b>Acessível</b>entrada e banheiro</span></div>
         </div>
       </div>
 
-      <div class="art" aria-hidden="true">
-        <div class="blob"></div>
-        <svg viewBox="0 0 400 400">
-          <g class="float"><ellipse cx="110" cy="120" rx="38" ry="46" fill="#ff6b5c"/><path d="M110 166l-6 10h12z" fill="#ff6b5c"/><path d="M110 176c-6 30 12 50 0 90" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/><ellipse cx="98" cy="104" rx="9" ry="14" fill="#fff" opacity=".35"/></g>
-          <g class="float d2"><ellipse cx="300" cy="96" rx="34" ry="41" fill="#ffc93c"/><path d="M300 137l-5 9h10z" fill="#ffc93c"/><path d="M300 146c8 26-10 46 2 84" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/><ellipse cx="289" cy="82" rx="8" ry="12" fill="#fff" opacity=".4"/></g>
-          <g class="float d3"><ellipse cx="226" cy="64" rx="26" ry="31" fill="#fff"/><path d="M226 95l-4 8h8z" fill="#fff"/></g>
-          <g transform="translate(118 214)">
-            <rect x="0" y="70" width="164" height="70" rx="14" fill="#fff"/>
-            <rect x="18" y="20" width="128" height="58" rx="12" fill="#ffe9e6"/>
-            <path d="M0 96c20 10 40-10 55 0s35 10 55 0 35-10 54 0" stroke="#ff6b5c" stroke-width="7" fill="none" stroke-linecap="round"/>
-            <path d="M18 44c16 8 30-8 42 0s28 8 42 0 28-8 44 0" stroke="#14b8c8" stroke-width="6" fill="none" stroke-linecap="round"/>
-            <rect x="52" y="-8" width="8" height="28" rx="3" fill="#8f7bff"/><rect x="78" y="-8" width="8" height="28" rx="3" fill="#ffc93c"/><rect x="104" y="-8" width="8" height="28" rx="3" fill="#14b8c8"/>
-            <path d="M56-18c-5 5 0 10 0 10s5-5 0-10z" fill="#ffc93c"/><path d="M82-18c-5 5 0 10 0 10s5-5 0-10z" fill="#ffc93c"/><path d="M108-18c-5 5 0 10 0 10s5-5 0-10z" fill="#ffc93c"/>
-          </g>
-          <g fill="#fff" opacity=".9"><circle cx="70" cy="290" r="6"/><circle cx="335" cy="250" r="8"/><circle cx="350" cy="300" r="4"/><circle cx="52" cy="230" r="4"/></g>
-          <g opacity=".85"><rect x="40" y="190" width="10" height="5" rx="2" fill="#ffc93c" transform="rotate(30 45 192)"/><rect x="350" y="180" width="10" height="5" rx="2" fill="#ff6b5c" transform="rotate(-20 355 182)"/><rect x="170" y="40" width="10" height="5" rx="2" fill="#8f7bff" transform="rotate(50 175 42)"/></g>
-        </svg>
+      <div class="art" aria-hidden="true" data-reveal style="--d:.2s">
+        <div class="poster">
+          <div class="balloons">
+            <div class="b b1"><svg viewBox="0 0 60 110"><ellipse cx="30" cy="30" rx="24" ry="28" fill="none" stroke="#fbeee0" stroke-width="3"/><path d="M22 14c-4 4-6 9-5 14" stroke="#fbeee0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 58l-4 6h8z" fill="#fbeee0"/><path d="M30 64c-6 12 6 20 0 32s4 10 0 14" stroke="#fbeee0" stroke-width="2" fill="none"/></svg></div>
+            <div class="b b2"><svg viewBox="0 0 60 110"><ellipse cx="30" cy="30" rx="24" ry="28" fill="#fbeee0"/><path d="M21 15c-4 4-6 9-5 14" stroke="#d9772b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 58l-4 6h8z" fill="#fbeee0"/><path d="M30 64c6 12-6 20 0 32s-4 10 0 14" stroke="#fbeee0" stroke-width="2" fill="none"/></svg></div>
+            <div class="b b3"><svg viewBox="0 0 60 110"><ellipse cx="30" cy="30" rx="24" ry="28" fill="#1c2a4d"/><path d="M21 15c-4 4-6 9-5 14" stroke="#fbeee0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/><path d="M30 58l-4 6h8z" fill="#1c2a4d"/><path d="M30 64c-6 12 6 20 0 32s4 10 0 14" stroke="#fbeee0" stroke-width="2" fill="none"/></svg></div>
+          </div>
+          <div class="confetti">
+            <i style="left:8%;top:0;background:#fbeee0;animation-delay:-1s"></i>
+            <i style="left:28%;top:0;background:#1c2a4d;animation-delay:-4s"></i>
+            <i style="left:52%;top:0;background:#fbeee0;animation-delay:-6.5s;border-radius:50%"></i>
+            <i style="left:76%;top:0;background:#141414;animation-delay:-2.5s"></i>
+            <i style="left:90%;top:0;background:#fbeee0;animation-delay:-8s;border-radius:50%"></i>
+          </div>
+          <div class="txt"><small>SALÃO DE FESTA</small><strong>Conforto e diversão</strong><span>pra você e seus convidados.</span></div>
+        </div>
+        <div class="chipf c1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10V9" /> <path d="M16.472 15a6 6 0 0 1-8.943 0" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" /></svg><div>Espaço kids<small>pra criançada brincar</small></div></div>
+        <div class="chipf c2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></svg><div>Fraldário<small>no local</small></div></div>
       </div>
     </div>
-    <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30H0z"/></svg>
   </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>Aniversário infantil</span><span>Chá revelação</span><span>Batizado</span><span>15 anos</span><span>Confraternização</span><span>Festa de adulto</span>
+    <span>Aniversário infantil</span><span>Chá revelação</span><span>Batizado</span><span>15 anos</span><span>Confraternização</span><span>Festa de adulto</span>
+  </div></div>
 
   <section id="festas">
     <div class="wrap">
-      <div class="kicker">Para cada ocasião</div>
+      <div data-reveal><span class="kicker">Para cada ocasião</span>
       <h2 class="h2">Que festa vai ser?</h2>
-      <p class="sub">Do primeiro aninho à confraternização da empresa, a gente cuida do espaço e da estrutura pra você só curtir.</p>
-
+      <p class="sub">Do primeiro aninho à confraternização da empresa, o espaço tá pronto pra você só curtir.</p></div>
       <div class="cards">
-        <article class="card c1">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 0-5 2.3-5 5.2 0 3.4 3 5.8 5 5.8s5-2.4 5-5.8C17 5.3 15 3 12 3z"/><path d="M12 14v2c0 2-2 3-2 5"/></svg></div>
+        <article class="card" data-reveal>
+          <div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" /> <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" /> <path d="M2 21h20" /> <path d="M7 8v3" /> <path d="M12 8v3" /> <path d="M17 8v3" /> <path d="M7 4h.01" /> <path d="M12 4h.01" /> <path d="M17 4h.01" /></svg></div>
           <h3>Aniversário infantil</h3>
-          <p>Espaço kids, brincadeiras e aquele clima de festa que a criançada lembra o ano inteiro.</p>
-          <ul><li>Espaço pensado pras crianças</li><li>Fraldário no local</li><li>Opções de pacote sob consulta</li></ul>
-          <div class="price">Valores sob consulta</div>
+          <p>Espaço kids e aquele clima de festa que a criançada lembra o ano inteiro.</p>
+          <ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Espaço pensado pras crianças</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Fraldário no local</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Pacotes combinados com você</li></ul>
+          <div class="price"><span>Valores sob consulta</span><a href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20saber%20sobre%20anivers%C3%A1rio%20infantil%20no%20Splash." target="_blank" rel="noopener">Consultar<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a></div>
         </article>
-        <article class="card c2">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8M12 15v7M5 3h14l-1.5 6.5A5.6 5.6 0 0 1 12 14a5.6 5.6 0 0 1-5.5-4.5z"/></svg></div>
+        <article class="card" data-reveal style="--d:.1s">
+          <div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></svg></div>
           <h3>Festas particulares</h3>
-          <p>Chá revelação, batizado, 15 anos, aniversário de adulto. Um espaço charmoso pra reunir quem você gosta.</p>
-          <ul><li>Espaço charmoso e diferenciado</li><li>Wi-Fi para convidados</li><li>Detalhes combinados com você</li></ul>
-          <div class="price">Valores sob consulta</div>
+          <p>Chá revelação, batizado, 15 anos, aniversário de adulto. Um salão pra reunir quem você gosta.</p>
+          <ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Salão aconchegante</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Wi-Fi para convidados</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Detalhes combinados com você</li></ul>
+          <div class="price"><span>Valores sob consulta</span><a href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20saber%20sobre%20festa%20particular%20no%20Splash." target="_blank" rel="noopener">Consultar<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a></div>
         </article>
-        <article class="card c3">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+        <article class="card" data-reveal style="--d:.2s">
+          <div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></svg></div>
           <h3>Eventos corporativos</h3>
           <p>Confraternização de fim de ano, café com a equipe, lançamento. Organizado e sem dor de cabeça.</p>
-          <ul><li>Estacionamento no local</li><li>Pagamento por cartão e aproximação</li><li>Atendimento direto pelo WhatsApp</li></ul>
-          <div class="price">Valores sob consulta</div>
+          <ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Estacionamento no local</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Cartão e aproximação</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Atendimento direto no WhatsApp</li></ul>
+          <div class="price"><span>Valores sob consulta</span><a href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20saber%20sobre%20evento%20corporativo%20no%20Splash." target="_blank" rel="noopener">Consultar<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a></div>
         </article>
       </div>
     </div>
@@ -238,58 +303,61 @@
 
   <section id="estrutura" class="estrutura">
     <div class="wrap">
-      <div class="kicker">Estrutura</div>
+      <div data-reveal><span class="kicker">Estrutura</span>
       <h2 class="h2">Pensado pra família inteira.</h2>
-      <p class="sub">Tudo o que faz diferença no dia, do carrinho do bebê ao avô que precisa de acessibilidade.</p>
+      <p class="sub">Do carrinho do bebê ao avô que precisa de acessibilidade, tudo o que faz diferença no dia.</p></div>
       <div class="grid-e">
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M10 22l1-7h2l1 7M8 10h8"/></svg><b>Espaço kids</b><span>Área para as crianças brincarem com segurança.</span></div>
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v4a8 8 0 0 1-16 0z"/><path d="M8 6c0-1 1-2 2-2M14 6c0-1 1-2 2-2"/></svg><b>Fraldário</b><span>Trocador no local, sem improviso.</span></div>
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="4" r="2"/><path d="M9 7v6h5l3 6M9 13a5 5 0 1 0 5 5"/></svg><b>Acessibilidade</b><span>Entrada, banheiro e estacionamento acessíveis.</span></div>
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg><b>Wi-Fi e estacionamento</b><span>Estacionamento próprio e vagas na rua.</span></div>
+        <div data-reveal><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10V9" /> <path d="M16.472 15a6 6 0 0 1-8.943 0" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" /></svg><b>Espaço kids</b><span>Área pra criançada brincar enquanto os adultos aproveitam.</span></div>
+        <div data-reveal style="--d:.08s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /> <path d="M15 12h.01" /> <path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /> <path d="M9 12h.01" /></svg><b>Fraldário</b><span>Trocador no local, sem improviso.</span></div>
+        <div data-reveal style="--d:.16s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /> <path d="M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" /> <path d="M4.24 14.5a5 5 0 0 0 6.88 6" /> <path d="m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" /> <circle cx="16" cy="4" r="1" fill="currentColor" /></svg><b>Acessibilidade</b><span>Entrada, banheiro e estacionamento acessíveis.</span></div>
+        <div data-reveal style="--d:.24s"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /> <circle cx="7" cy="17" r="2" /> <path d="M9 17h6" /> <circle cx="17" cy="17" r="2" /></svg><b>Estacionamento e Wi-Fi</b><span>Vagas no local e internet pros convidados.</span></div>
       </div>
     </div>
   </section>
 
   <section id="como">
     <div class="wrap">
-      <div class="kicker">Como reservar</div>
-      <h2 class="h2">Três passos e a data é sua.</h2>
-      <div class="steps">
-        <div class="step"><h3>Chama no WhatsApp</h3><p>Conta a data, o tipo de festa e quantas pessoas você espera.</p></div>
-        <div class="step"><h3>Monta o pacote</h3><p>A gente apresenta as opções e ajusta ao que você imaginou.</p></div>
-        <div class="step"><h3>É só aproveitar</h3><p>No dia, o espaço tá pronto. Você chega, recebe os convidados e curte.</p></div>
+      <div data-reveal style="text-align:center"><span class="kicker">Como reservar</span>
+      <h2 class="h2">Três passos e a data é sua.</h2></div>
+      <div class="steps" data-reveal>
+        <div class="step"><div class="n">1</div><h3>Chama no WhatsApp</h3><p>Conta a data, o tipo de festa e quantas pessoas você espera.</p></div>
+        <div class="step"><div class="n">2</div><h3>Monta o pacote</h3><p>A equipe apresenta as opções e ajusta ao que você imaginou.</p></div>
+        <div class="step"><div class="n">3</div><h3>É só aproveitar</h3><p>No dia, o salão tá pronto. Você chega, recebe os convidados e curte.</p></div>
       </div>
     </div>
   </section>
 
-  <div class="wrap">
+  <div class="wrap" data-reveal>
     <div class="cta-band">
+      <svg class="bal" viewBox="0 0 60 110" aria-hidden="true"><ellipse cx="30" cy="30" rx="24" ry="28" fill="none" stroke="#fff" stroke-width="3"/><path d="M30 58l-4 6h8z" fill="#fff"/><path d="M30 64c-6 12 6 20 0 32s4 10 0 14" stroke="#fff" stroke-width="2" fill="none"/></svg>
       <div>
         <h2>Janeiro tá chegando. Garanta a sua data.</h2>
-        <p>Consulte a sua sem compromisso.</p>
+        <p>Consulte a disponibilidade sem compromisso.</p>
       </div>
-      <a class="btn" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Eventos." target="_blank" rel="noopener">Consultar minha data →</a>
+      <a class="btn" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Buffet." target="_blank" rel="noopener"><svg class="bi wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar minha data</a>
     </div>
   </div>
 
   <section id="local">
     <div class="wrap">
-      <div class="kicker">Onde fica</div>
-      <h2 class="h2">Passa aqui pra conhecer.</h2>
+      <div data-reveal><span class="kicker">Onde fica</span>
+      <h2 class="h2">Passa aqui pra conhecer.</h2></div>
       <div class="local">
-        <div class="box">
-          <h3>Splash Eventos</h3>
-          <p>Av. Otto Krakauer, 1097, Santa Casa</p>
-          <p>Passos, MG · 37904-028</p>
-          <p style="margin-top:14px"><strong>(35) 98866-2828</strong></p>
-          <div class="hours" style="margin-top:20px">
-            <div><span>Terça a sexta</span><span>10h às 17h</span></div>
-            <div><span>Sábado</span><span>9h às 14h</span></div>
-            <div><span>Domingo e segunda</span><span>Fechado para visitas</span></div>
+        <div class="box" data-reveal>
+          <h3>Splash Eventos · Buffet</h3>
+          <div class="row"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg><span>Av. Otto Krakauer, 1097, Santa Casa<br>Passos, MG · 37904-028</span></div>
+          <div class="row"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><span><strong>(35) 98866-2828</strong></span></div>
+          <div class="row"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></svg><span>Visitas com horário combinado</span></div>
+          <div class="hours" data-hours>
+            <div data-days="2,3,4,5"><span>Terça a sexta</span><span>10h às 17h</span></div>
+            <div data-days="6"><span>Sábado</span><span>9h às 14h</span></div>
+            <div data-days="0,1"><span>Domingo e segunda</span><span>Fechado</span></div>
           </div>
+          <a class="btn btn-wa" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20ao%20Splash%20Buffet." target="_blank" rel="noopener"><svg class="bi wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Agendar visita</a>
         </div>
-        <div class="map">
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Splash%20Eventos%20Av.%20Otto%20Krakauer%2C%201097%20Passos%20MG" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+        <div class="map" data-reveal style="--d:.1s">
+          <iframe title="Mapa do Splash Buffet" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20Otto%20Krakauer%2C%201097%2C%20Passos%20-%20MG&z=16&output=embed"></iframe>
+          <a class="btn btn-sm gm-btn" href="https://www.google.com/maps/search/?api=1&query=Splash%20Eventos%20Av.%20Otto%20Krakauer%2C%201097%20Passos%20MG" target="_blank" rel="noopener"><svg class="bi gm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg>Abrir no Google Maps</a>
         </div>
       </div>
     </div>
@@ -298,13 +366,41 @@
 
 <footer>
   <div class="wrap">
-    <span>Splash Eventos · Buffet infantil, festas e corporativo · Passos, MG</span>
+    <span class="wordmark">Splash<small>BUFFET · PASSOS, MG</small></span>
     <span>Prévia de demonstração feita por Gui, designer. Informações da ficha pública no Google.</span>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Eventos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
-</a>
+<a class="fab" href="https://wa.me/5535988662828?text=Ol%C3%A1!%20Quero%20consultar%20uma%20data%20no%20Splash%20Buffet." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="bi wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span class="tip">Fala com a gente</span></a>
+
+<script>
+(function(){var d=new Date().getDay();document.querySelectorAll('[data-hours] [data-days]').forEach(function(r){if(r.getAttribute('data-days').split(',').indexOf(String(d))>-1)r.classList.add('today');});})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  var h = document.querySelector('header');
+  var onScroll = function(){ if (h) h.classList.toggle('scrolled', window.scrollY > 10); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var end = parseFloat(el.getAttribute('data-count')), dec = (el.getAttribute('data-count').split('.')[1]||'').length;
+    var fmt = function(v){ return v.toFixed(dec).replace('.', ','); };
+    if (reduce) { el.textContent = fmt(end); return; }
+    var started = false;
+    var run = function(){ if (started) return; started = true; var t0 = performance.now(), d = 1200;
+      (function step(t){ var p = Math.min(1, (t - t0) / d); p = 1 - Math.pow(1 - p, 3); el.textContent = fmt(end * p); if (p < 1) requestAnimationFrame(step); })(t0); };
+    if ('IntersectionObserver' in window) { var o = new IntersectionObserver(function(e){ if (e[0].isIntersecting){ run(); o.disconnect(); } }); o.observe(el); } else run();
+  });
+})();
+</script>
+
 </body>
 </html>
