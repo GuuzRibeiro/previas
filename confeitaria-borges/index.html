@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Confeitaria Borges · Jd. Tietê · Bolos e sobremesas</title>
+<meta name="description" content="Bolos, fatias, tortas e cheesecakes da Confeitaria Borges do Jardim Tietê, Zona Leste de São Paulo. Encomende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@600;700&family=Sacramento&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#173f66; --navy-2:#24448c; --sky:#dde9f6; --sky-2:#eef4fb;
+  --gold:#bf9020; --gold-2:#e2c36a; --ink:#1a2338; --muted:#5b6782; --white:#fff;
+  --wa:#25D366; --radius:22px; --shadow:0 18px 50px -20px rgba(28,55,103,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--sky-2);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.demo{background:var(--navy);color:#fff;text-align:center;font-size:.82rem;padding:.55rem 1rem;letter-spacing:.02em;position:relative;z-index:30}
+.demo strong{color:var(--gold-2)}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(238,244,251,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(28,55,103,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.wordmark{display:block;width:150px;height:auto;overflow:visible}
+.wordmark .crown{transform-origin:50% 100%;transform-box:fill-box;transition:transform .4s}
+.brand:hover .wordmark .crown{transform:rotate(-8deg) translateY(-2px)}
+.brand .unit{font-weight:700;color:var(--navy-2);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;border-left:1.5px solid rgba(23,63,102,.18);padding-left:.7rem;line-height:1.3}
+@media(max-width:480px){.wordmark{width:122px}.brand .unit{display:none}}
+.nav-links{display:flex;gap:1.6rem;font-weight:500;font-size:.95rem}
+.nav-links a{text-decoration:none;color:var(--navy);position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+@media(max-width:780px){.nav-links{display:none}}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .25s,box-shadow .25s,background .25s;border:0;cursor:pointer}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 30px -12px rgba(37,211,102,.8)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 18px 36px -12px rgba(37,211,102,.9)}
+.btn-ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(28,55,103,.18)}
+.btn-ghost:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.btn-sm{padding:.6rem 1.1rem;font-size:.9rem}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:5rem 0 6rem;isolation:isolate}
+.marble{position:absolute;inset:-20%;z-index:-2;background:
+  radial-gradient(40% 35% at 20% 30%,#cfe0f3 0%,transparent 70%),
+  radial-gradient(35% 40% at 80% 20%,#b9d2ee 0%,transparent 70%),
+  radial-gradient(45% 45% at 70% 80%,#e6eff9 0%,transparent 70%),
+  radial-gradient(30% 30% at 10% 85%,#c4d9f1 0%,transparent 70%),#eaf2fb;
+  animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{0%{transform:translate3d(0,0,0) rotate(0)}100%{transform:translate3d(-4%,3%,0) rotate(6deg)}}
+.veins{position:absolute;inset:0;z-index:-1;opacity:.55;pointer-events:none}
+.veins path{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease forwards}
+.veins path:nth-child(2){animation-delay:.6s;stroke-width:.8}
+.veins path:nth-child(3){animation-delay:1.2s;stroke-width:.7}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sparkle{position:absolute;z-index:-1;width:10px;height:10px;background:var(--gold-2);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:float 7s ease-in-out infinite;opacity:.8}
+@keyframes float{0%,100%{transform:translateY(0) scale(1) rotate(0)}50%{transform:translateY(-18px) scale(1.25) rotate(45deg)}}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:var(--navy);padding:.4rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;box-shadow:var(--shadow)}
+.eyebrow .star{color:var(--gold)}
+h1{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.05;color:var(--navy);margin:1.2rem 0 .4rem;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--navy-2)}
+.script{font-family:"Dancing Script",cursive;color:var(--gold);font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.1}
+.lead{font-size:1.1rem;color:var(--muted);max-width:34rem;margin:1.1rem 0 2rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.badge-card{position:relative;justify-self:center;width:min(360px,100%)}
+.badge-card .logo-frame{border-radius:32px;overflow:hidden;box-shadow:0 30px 70px -25px rgba(28,55,103,.55);transform:rotate(-3deg);animation:bob 6s ease-in-out infinite;background:#fff;border:6px solid #fff}
+.badge-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+@keyframes bob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-10px)}}
+.floating-chip{position:absolute;background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:.55rem}
+.floating-chip svg{width:20px;height:20px;color:var(--gold)}
+.eyebrow svg{flex:none}
+.chip-1{left:-28px;bottom:40px;animation:float 6s ease-in-out infinite}
+.chip-2{right:-18px;top:30px;animation:float 7s ease-in-out infinite .8s}
+@media(max-width:880px){.hero{padding:3.2rem 0 4rem}.hero-grid{grid-template-columns:1fr;gap:3rem}.badge-card{width:min(280px,80%)}.chip-1{left:-14px}.chip-2{right:-10px}}
+
+/* SECTIONS */
+section{padding:5.5rem 0}
+.sec-head{text-align:center;max-width:40rem;margin:0 auto 3rem}
+.sec-head .script{font-size:1.7rem}
+h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.9rem);color:var(--navy);line-height:1.15;margin:.2rem 0 .8rem}
+.sec-head p{color:var(--muted)}
+.divider{display:flex;align-items:center;justify-content:center;gap:.7rem;margin-top:1rem;color:var(--gold)}
+.divider::before,.divider::after{content:"";height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{transform:scaleX(-1)}
+
+/* DESTAQUE */
+.feature{background:var(--navy);color:#fff;border-radius:34px;padding:3.2rem;display:grid;grid-template-columns:.9fr 1.1fr;gap:2.5rem;align-items:center;position:relative;overflow:hidden}
+.feature::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(191,144,32,.32),transparent 65%);right:-120px;top:-140px;animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.15)}}
+.feature h2{color:#fff}
+.feature p{color:#c9d6ec}
+.feature .tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px}
+.cake{position:relative;width:min(300px,100%);aspect-ratio:1;margin-inline:auto}
+.cake svg{width:100%;height:100%;filter:drop-shadow(0 25px 40px rgba(0,0,0,.35))}
+.cake .berry{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cake .berry:nth-of-type(2){animation-delay:.7s}
+.cake .berry:nth-of-type(3){animation-delay:1.4s}
+@media(max-width:820px){.feature{grid-template-columns:1fr;padding:2.2rem 1.5rem;text-align:center}}
+
+/* MENU */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:2.2rem}
+.tab{background:#fff;border:0;border-radius:999px;padding:.65rem 1.2rem;font:600 .95rem "DM Sans";color:var(--navy);cursor:pointer;box-shadow:inset 0 0 0 1.5px rgba(28,55,103,.12);transition:all .25s}
+.tab:hover{box-shadow:inset 0 0 0 1.5px var(--gold)}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(28,55,103,.8)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.item{background:#fff;border-radius:var(--radius);padding:1.4rem 1.4rem 1.2rem;position:relative;transition:transform .3s,box-shadow .3s;box-shadow:0 2px 0 rgba(28,55,103,.04);overflow:hidden}
+.item::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.item:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.item:hover::after{transform:scaleX(1)}
+.item .dot{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:.9rem;background:var(--sky)}
+.item .dot svg{width:22px;height:22px;color:var(--navy)}
+.item h3{font-family:"Playfair Display",serif;font-size:1.15rem;color:var(--navy);line-height:1.25}
+.item p{font-size:.92rem;color:var(--muted);margin:.35rem 0 .9rem}
+.item .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;font-weight:700;color:var(--gold)}
+.item .meta span:last-child{color:var(--muted);font-weight:500;transition:color .3s}
+.item:hover .meta span:last-child{color:var(--navy)}
+.panel[hidden]{display:none}
+.menu-note{text-align:center;margin-top:2rem;color:var(--muted);font-size:.95rem}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:2rem 1.6rem;position:relative;box-shadow:0 2px 0 rgba(28,55,103,.04)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:1.6rem;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);font:700 1.05rem "Playfair Display";display:grid;place-items:center;box-shadow:0 8px 18px -8px rgba(191,144,32,.9)}
+.step svg{width:30px;height:30px;color:var(--navy);margin:.6rem 0 .8rem}
+.step h3{font-family:"Playfair Display",serif;color:var(--navy);font-size:1.2rem}
+.step p{color:var(--muted);font-size:.95rem}
+@media(max-width:780px){.steps{grid-template-columns:1fr;gap:2rem}}
+
+/* REVIEWS */
+.reviews{background:linear-gradient(180deg,var(--sky) 0%,var(--sky-2) 100%)}
+.score{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2.5rem;background:#fff;border-radius:30px;padding:2.4rem;box-shadow:var(--shadow);max-width:760px;margin:0 auto}
+.score .big{font-family:"Playfair Display",serif;font-size:4.4rem;color:var(--navy);line-height:1}
+.stars{display:flex;gap:4px;color:var(--gold)}
+.stars svg{width:24px;height:24px}
+.score .info{max-width:22rem}
+.score .info p{color:var(--muted);margin-top:.5rem}
+.quote{font-family:"Playfair Display",serif;font-style:italic;color:var(--navy);font-size:1.15rem;margin-top:.8rem}
+.g-logo{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--muted);font-weight:500}
+.g-logo svg{width:18px;height:18px}
+.topics{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.topics span{background:var(--sky);color:var(--navy);font-size:.8rem;font-weight:600;padding:.35rem .75rem;border-radius:999px;transition:background .25s,color .25s}
+.topics span:hover{background:var(--navy);color:#fff}
+.score .big{display:flex;align-items:baseline;gap:.2rem}
+
+/* LOJA */
+.where{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:stretch}
+.where .script{font-size:1.7rem}
+.muted{color:var(--muted)}
+.addr{display:flex;gap:.7rem;margin-top:1.4rem;color:var(--ink)}
+.addr svg,.hours-h svg,.perks svg{width:20px;height:20px;flex:none;color:var(--gold);margin-top:3px}
+.hours{margin-top:1.4rem;background:#fff;border-radius:var(--radius);padding:1.3rem 1.5rem;box-shadow:0 2px 0 rgba(23,63,102,.04)}
+.hours-h{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.5rem}
+.hours-h strong{display:flex;align-items:center;gap:.55rem;font-family:"Playfair Display",serif;font-size:1.2rem;color:var(--navy)}
+.hours-h svg{margin-top:0}
+.now{display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;border-radius:999px;padding:.3rem .75rem;background:var(--sky);color:var(--navy)}
+.now::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.now.open{background:#e2f6ea;color:#18794a}
+.now.open::before{animation:ping 1.8s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(24,121,74,.5)}100%{box-shadow:0 0 0 9px rgba(24,121,74,0)}}
+.hours ul{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:.5rem 0;border-top:1px dashed rgba(23,63,102,.14);color:var(--muted);font-size:.95rem}
+.hours li.today{color:var(--navy);font-weight:700}
+.hours li.today span:first-child::after{content:"hoje";margin-left:.6rem;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;background:var(--gold-2);color:var(--navy);border-radius:999px;padding:.15rem .5rem}
+.perks{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.2rem;font-size:.92rem;font-weight:500;color:var(--navy)}
+.perks span{display:inline-flex;align-items:center;gap:.45rem}
+.perks svg{margin-top:0}
+.map{position:relative;border-radius:30px;overflow:hidden;min-height:480px;box-shadow:var(--shadow);background:var(--sky);border:6px solid #fff}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gm-btn{position:absolute;right:14px;top:14px}
+@media(max-width:880px){.where{grid-template-columns:1fr;gap:2rem}.map{min-height:360px}.gm-btn{top:auto;right:50%;bottom:14px;transform:translateX(50%)}.gm-btn:hover{transform:translateX(50%) translateY(-3px)}}
+.maps-ico{width:20px;height:20px}
+
+/* CTA FINAL */
+.final{text-align:center;background:var(--navy);color:#fff;border-radius:34px;padding:4rem 1.5rem;position:relative;overflow:hidden}
+.final h2{color:#fff}
+.final p{color:#c9d6ec;max-width:32rem;margin:0 auto 2rem}
+.final .script{color:var(--gold-2)}
+
+footer{padding:2.5rem 0 6rem;text-align:center;color:var(--muted);font-size:.88rem}
+footer .script{font-size:1.5rem}
+
+/* WHATSAPP FLUTUANTE */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:40;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.9);transition:transform .25s}
+.wa-float svg{width:34px;height:34px;color:#fff}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);z-index:-1;animation:ring 2.4s ease-out infinite}
+.wa-float:hover{transform:scale(1.08)}
+@keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .veins path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Prévia de demonstração feita por <strong>Gui, designer</strong>. Não é o site oficial.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="gmaps" viewBox="0 0 24 24"><path fill="#4285F4" d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.002-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></symbol>
+    <symbol id="gg" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+    <symbol id="cup" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16.5"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></g></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></symbol>
+    <symbol id="cake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3M12 8v3M17 8v3"/><path d="M7 4h.01M12 4h.01M17 4h.01"/></g></symbol>
+    <symbol id="pie" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18l-2 7H5z"/><path d="M3 13c0-4.4 4-8 9-8s9 3.6 9 8"/><path d="M8 9l1 1M12 7v1.5M16 9l-1 1"/></g></symbol>
+    <symbol id="slice" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l18-8v8z"/><path d="M3 18l18-8"/><path d="M3 14l18-8"/><path d="M21 6v4"/></g></symbol>
+    <symbol id="snack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M8 12c1.5 1 2.5 1 4 0s2.5-1 4 0"/><path d="M12 5V3"/></g></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></g></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></g></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 14H5z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></g></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></g></symbol>
+    <symbol id="crown" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></g></symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#topo">
+      <svg class="wordmark" viewBox="0 0 300 92" role="img" aria-label="Confeitaria Borges">
+        <g class="crown"><path d="M98 30 l-6-16 10 7 7-12 7 12 10-7-6 16z" fill="#bf9020"/><path d="M98 33h30" stroke="#a87a10" stroke-width="3" stroke-linecap="round"/><path d="M109 4v7M105.5 7.5h7" stroke="#bf9020" stroke-width="2.4" stroke-linecap="round"/><circle cx="92" cy="13" r="2.3" fill="#bf9020"/><circle cx="126" cy="13" r="2.3" fill="#bf9020"/></g>
+        <text x="132" y="32" font-family="'DM Sans',sans-serif" font-weight="700" font-size="21" letter-spacing="1" fill="#173f66">CONFEITARIA</text>
+        <text x="2" y="84" font-family="Sacramento,cursive" font-size="74" fill="#173f66">Borges</text>
+      </svg>
+      <span class="unit">Jd. Tietê</span>
+    </a>
+    <div class="nav-links">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como-pedir">Como encomendar</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#loja">Onde fica</a>
+    </div>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20encomendar%20um%20bolo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar</a>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="marble"></div>
+  <svg class="veins" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 120 C 240 60, 380 260, 640 200 S 1060 40, 1460 160"/>
+    <path d="M-20 520 C 200 460, 420 600, 700 540 S 1120 380, 1460 470"/>
+    <path d="M300 -10 C 340 160, 220 300, 380 420 S 560 640, 520 720"/>
+  </svg>
+  <i class="sparkle" style="top:18%;left:8%"></i>
+  <i class="sparkle" style="top:70%;left:45%;animation-delay:1.2s;width:7px;height:7px"></i>
+  <i class="sparkle" style="top:14%;left:58%;animation-delay:2.1s"></i>
+  <i class="sparkle" style="top:82%;left:88%;animation-delay:.6s;width:13px;height:13px"></i>
+  <i class="sparkle" style="top:40%;left:94%;animation-delay:3s;width:6px;height:6px"></i>
+
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow reveal"><svg width="16" height="16" aria-hidden="true"><use href="#gg"/></svg><span class="star">★ 4,8</span> 225 avaliações no Google</span>
+      <h1 class="reveal d1">Bolos que viram <em>a melhor parte</em> da festa.</h1>
+      <div class="script reveal d2">Porque você merece!</div>
+      <p class="lead reveal d2">Mais de 40 sabores feitos todo dia: bolos inteiros, fatias, tortas, cheesecake e pudim. Passe na loja do Jardim Tietê ou encomende o bolo da sua festa direto pelo WhatsApp.</p>
+      <div class="cta-row reveal d3">
+        <a class="btn btn-wa" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20encomendar%20um%20bolo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="#cardapio"><svg aria-hidden="true"><use href="#list"/></svg>Ver cardápio</a>
+      </div>
+    </div>
+    <div class="badge-card reveal d2">
+      <div class="logo-frame"><img src="logo.png" alt="Logo da Confeitaria Borges Jd. Tietê: coroa dourada, Borges em letra cursiva azul e o lema Porque você merece!" width="600" height="600"></div>
+      <div class="floating-chip chip-1"><svg aria-hidden="true"><use href="#crown"/></svg>Mais de 40 sabores</div>
+      <div class="floating-chip chip-2"><svg aria-hidden="true"><use href="#slice"/></svg>Fatias todo dia</div>
+    </div>
+  </div>
+</header>
+
+<section id="destaque">
+  <div class="wrap">
+    <div class="feature reveal">
+      <div class="cake" aria-hidden="true">
+        <svg viewBox="0 0 300 300">
+          <ellipse cx="150" cy="262" rx="118" ry="16" fill="rgba(0,0,0,.25)"/>
+          <rect x="52" y="150" width="196" height="105" rx="14" fill="#3b2419"/>
+          <rect x="52" y="180" width="196" height="16" fill="#f4e6d0"/>
+          <rect x="52" y="214" width="196" height="12" fill="#7a3b2a"/>
+          <path d="M52 158 q24 26 49 0 q24 26 49 0 q24 26 49 0 q24 26 49 0 v-16 h-196z" fill="#5a3324"/>
+          <ellipse cx="150" cy="146" rx="98" ry="20" fill="#5a3324"/>
+          <g class="berry"><path d="M105 128 c-12 -2 -16 16 -4 22 c10 5 20 -6 16 -16 c-2 -5 -7 -6 -12 -6z" fill="#d6304a"/><path d="M104 127 l4 -8 l4 8" fill="none" stroke="#3a8f46" stroke-width="3" stroke-linecap="round"/></g>
+          <g class="berry"><path d="M150 118 c-13 -2 -18 18 -5 24 c11 5 22 -6 18 -17 c-2 -5 -8 -7 -13 -7z" fill="#e23b55"/><path d="M149 117 l4 -9 l4 9" fill="none" stroke="#3a8f46" stroke-width="3" stroke-linecap="round"/></g>
+          <g class="berry"><path d="M195 128 c-12 -2 -16 16 -4 22 c10 5 20 -6 16 -16 c-2 -5 -7 -6 -12 -6z" fill="#d6304a"/><path d="M194 127 l4 -8 l4 8" fill="none" stroke="#3a8f46" stroke-width="3" stroke-linecap="round"/></g>
+          <circle cx="80" cy="60" r="4" fill="#e3c77d"/><circle cx="235" cy="80" r="3" fill="#e3c77d"/><circle cx="215" cy="40" r="2.5" fill="#e3c77d"/>
+        </svg>
+      </div>
+      <div>
+        <span class="tag">O queridinho</span>
+        <h2>Nutella com morango</h2>
+        <p>O sabor que os clientes mais citam nas avaliações do Google: massa de chocolate, Nutella, mousse de chocolate e pedaços de morango.</p>
+        <div class="cta-row" style="margin-top:1.6rem">
+          <a class="btn btn-wa" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20encomendar%20o%20bolo%20de%20Nutella%20com%20morango." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cardapio" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="script">feito com carinho</div>
+      <h2>Cardápio de encomendas</h2>
+      <p>Alguns dos mais de 40 sabores da casa. Tamanhos e valores sob consulta no WhatsApp.</p>
+      <div class="divider">✦</div>
+    </div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="choco">Massa chocolate</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="branca">Massa branca</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="tortas">Tortas e sobremesas</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="salgados">Salgados e velas</button>
+    </div>
+
+    <div class="panel grid" id="choco">
+      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Black Nutella com morango</h3><p>Nutella, mousse de chocolate e pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com Ferrero</h3><p>Bolo de trufa com Ferrero, especialmente pra você.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Brigadeiro com moça</h3><p>Brigadeiro caseiro e leite condensado firme.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Floresta negra com morango</h3><p>Mousse branco com cerejas e mousse branco com morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Gargamel</h3><p>Trufa de chocolate ao leite, doce de leite e nozes.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com ganache de maracujá</h3><p>Trufa de chocolate com ganache de maracujá.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+    </div>
+
+    <div class="panel grid" id="branca" hidden>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Red velvet</h3><p>O clássico aveludado, especialmente feito pra você.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Pistache com morangos</h3><p>Creme de pistache, mousse de pistache e morangos.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Ninho com morango</h3><p>Ninho cremoso com pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Doce de leite com nozes</h3><p>Bolo de nozes com doce de leite.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Olho de sogra</h3><p>Cocada com doce de leite e mousse branco com ameixa.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Moça com nozes</h3><p>Leite condensado firme, mousse branca e nozes.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+    </div>
+
+    <div class="panel grid" id="tortas" hidden>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Cheesecake de morango</h3><p>Base de biscoito, cheesecake e geleia de morango. Grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta trufada de chocolate</h3><p>Torta de chocolate feita com todo carinho.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Banoffee de doce de leite</h3><p>Biscoito, doce de leite, banana e mousse branco.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta holandesa</h3><p>Base de biscoito, mousse branco e chocolate.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Pudim de leite</h3><p>Com calda de caramelo, grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#slice"/></svg></div><h3>Fatias</h3><p>Fatias de 180 a 200 g pra matar a vontade na hora.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+    </div>
+
+    <div class="panel grid" id="salgados" hidden>
+      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de carne</h3><p>Pacote com 25 unidades pra festa.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de pernil</h3><p>Pra completar a mesa do aniversário.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#spark"/></svg></div><h3>Velas</h3><p>Números coloridos, estrelinhas, Júpiter e emojis de pavio mágico.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+    </div>
+
+    <p class="menu-note">Tem muito mais sabor no cardápio completo. Pergunte pelo seu favorito no WhatsApp.</p>
+  </div>
+</section>
+
+<section id="como-pedir" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="script">simples assim</div>
+      <h2>Como encomendar</h2>
+      <div class="divider">✦</div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><svg aria-hidden="true"><use href="#list"/></svg><h3>Escolha o sabor</h3><p>Navegue pelo cardápio e veja qual combina com a sua festa.</p></div>
+      <div class="step reveal d1"><svg aria-hidden="true"><use href="#chat"/></svg><h3>Chame no WhatsApp</h3><p>Fale o sabor, o tamanho e a data que você precisa.</p></div>
+      <div class="step reveal d2"><svg aria-hidden="true"><use href="#bag"/></svg><h3>Retire ou receba</h3><p>Retire na loja do Jardim Tietê ou peça a entrega, que também sai pelo app Keeta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="score reveal">
+      <div style="text-align:center">
+        <div class="big">4,8</div>
+        <div class="stars" aria-label="4,8 de 5 estrelas"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+      </div>
+      <div class="info">
+        <span class="g-logo"><svg aria-hidden="true"><use href="#gg"/></svg>225 avaliações no Google · 197 com 5 estrelas</span>
+        <p class="quote">&ldquo;Melhor bolo que já comi na vida!&rdquo;</p>
+        <p>É o que diz um cliente no Google, que também elogia o atendimento e as mesas pra comer na hora.</p>
+        <div class="topics"><span>bolo de morango com Nutella</span><span>bolos fresquinhos</span><span>sabor dos bolos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="loja">
+  <div class="wrap where">
+    <div class="info reveal">
+      <div class="script">pertinho de você</div>
+      <h2>Venha pra Borges</h2>
+      <p class="muted">Loja na esquina, com mesas pra comer na hora e café pra acompanhar a fatia.</p>
+      <div class="addr"><svg><use href="#pin"/></svg><span>Rua Senador Maynarde Gomes, 856, esquina com a Rua Cônego Antônio Dias Pequeno<br>Jardim Tietê, São Paulo, SP · 03945-050</span></div>
+      <div class="hours" data-hours>
+        <div class="hours-h"><strong><svg><use href="#clock"/></svg>Horários</strong><span class="now" id="now" hidden></span></div>
+        <ul>
+          <li data-day="1"><span>Segunda</span><span>11h às 18h</span></li>
+          <li data-day="2"><span>Terça</span><span>11h às 18h</span></li>
+          <li data-day="3"><span>Quarta</span><span>11h às 18h</span></li>
+          <li data-day="4"><span>Quinta</span><span>11h às 18h</span></li>
+          <li data-day="5"><span>Sexta</span><span>11h às 18h</span></li>
+          <li data-day="6"><span>Sábado</span><span>11h às 18h</span></li>
+          <li data-day="0"><span>Domingo</span><span>11h às 17h</span></li>
+        </ul>
+      </div>
+      <div class="perks"><span><svg><use href="#truck"/></svg>Entrega e delivery pelo Keeta</span><span><svg><use href="#cup"/></svg>Mesas e café</span><span><svg><use href="#bag"/></svg>Retirada na loja</span></div>
+      <div class="cta-row" style="margin-top:1.6rem">
+        <a class="btn btn-wa" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20encomendar%20um%20bolo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>(11) 95214-4068</a>
+      </div>
+    </div>
+    <div class="map reveal d1">
+      <iframe title="Mapa da Confeitaria Borges Jd. Tietê" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Senador%20Maynarde%20Gomes%2C%20856%2C%20Jardim%20Tiet%C3%AA%2C%20S%C3%A3o%20Paulo%20-%20SP&z=16&output=embed"></iframe>
+      <a class="btn btn-ghost btn-sm gm-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Confeitaria%20Borges%20Jd.%20Tiet%C3%AA&amp;query_place_id=ChIJn3GZ-yBnzpQRlzlTM5bw9R0" target="_blank" rel="noopener"><svg class="maps-ico" aria-hidden="true"><use href="#gmaps"/></svg>Abrir no Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:1rem">
+  <div class="wrap">
+    <div class="final reveal">
+      <div class="script">aniversário chegando?</div>
+      <h2>Garanta o seu bolo com antecedência</h2>
+      <p>Aniversários de janeiro e a Páscoa enchem a agenda rápido. Chame a Borges no WhatsApp e reserve a sua data.</p>
+      <a class="btn btn-wa" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20reservar%20uma%20encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="script">Porque você merece!</div>
+  <p>Confeitaria Borges Jd. Tietê · Rua Senador Maynarde Gomes, 856 · Jardim Tietê, São Paulo, SP · WhatsApp (11) 95214-4068</p>
+  <p style="margin-top:.4rem;font-size:.8rem">Prévia de demonstração feita por Gui, designer. Não é o site oficial. Informações da ficha pública no Google em dezembro de 2026.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20encomendar%20um%20bolo." target="_blank" rel="noopener" aria-label="Encomendar pelo WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+(function(){
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false');document.getElementById(x.dataset.tab).hidden=true;});
+    t.setAttribute('aria-selected','true');
+    var p=document.getElementById(t.dataset.tab);p.hidden=false;
+    p.querySelectorAll('.item').forEach(function(it,i){it.classList.remove('in');it.classList.add('reveal');setTimeout(function(){it.classList.add('in')},40+i*60);});
+  });});
+})();
+(function(){
+  try{
+    var H={0:[11,17],1:[11,18],2:[11,18],3:[11,18],4:[11,18],5:[11,18],6:[11,18]};
+    var N=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){for(var i=0;i<parts.length;i++)if(parts[i].type===t)return parts[i].value;};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+    var hr=(parseInt(get('hour'),10)%24)+parseInt(get('minute'),10)/60;
+    var li=document.querySelector('[data-hours] [data-day="'+d+'"]'); if(li) li.classList.add('today');
+    var now=document.getElementById('now'), t=H[d];
+    if(now&&d>-1){
+      if(t&&hr>=t[0]&&hr<t[1]){now.textContent='Aberto agora · até '+t[1]+'h';now.classList.add('open');}
+      else{var txt='Fechado agora';
+        if(t&&hr<t[0]) txt+=' · abre às '+t[0]+'h';
+        else{for(var k=1;k<=7;k++){var nd=(d+k)%7;if(H[nd]){txt+=' · abre '+(k===1?'amanhã':N[nd])+' às '+H[nd][0]+'h';break;}}}
+        now.textContent=txt;}
+      now.hidden=false;
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
