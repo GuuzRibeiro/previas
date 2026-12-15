@@ -28,7 +28,7 @@ a{color:inherit}
 nav{position:sticky;top:0;z-index:20;background:rgba(238,244,251,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(28,55,103,.08)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
-.wordmark{display:block;width:150px;height:auto;overflow:visible}
+.wordmark{display:block;width:168px;height:auto;overflow:visible}
 .wordmark .crown{transform-origin:50% 100%;transform-box:fill-box;transition:transform .4s}
 .brand:hover .wordmark .crown{transform:rotate(-8deg) translateY(-2px)}
 .brand .unit{font-weight:700;color:var(--navy-2);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;border-left:1.5px solid rgba(23,63,102,.18);padding-left:.7rem;line-height:1.3}
@@ -57,7 +57,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
   radial-gradient(30% 30% at 10% 85%,#c4d9f1 0%,transparent 70%),#eaf2fb;
   animation:drift 22s ease-in-out infinite alternate}
 @keyframes drift{0%{transform:translate3d(0,0,0) rotate(0)}100%{transform:translate3d(-4%,3%,0) rotate(6deg)}}
-.veins{position:absolute;inset:0;z-index:-1;opacity:.55;pointer-events:none}
+.veins{position:absolute;inset:0;z-index:-1;opacity:.35;pointer-events:none}
 .veins path{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease forwards}
 .veins path:nth-child(2){animation-delay:.6s;stroke-width:.8}
 .veins path:nth-child(3){animation-delay:1.2s;stroke-width:.7}
@@ -74,13 +74,14 @@ h1 em{font-style:italic;color:var(--navy-2)}
 .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
 .badge-card{position:relative;justify-self:center;width:min(360px,100%)}
 .badge-card .logo-frame{border-radius:32px;overflow:hidden;box-shadow:0 30px 70px -25px rgba(28,55,103,.55);transform:rotate(-3deg);animation:bob 6s ease-in-out infinite;background:#fff;border:6px solid #fff}
-.badge-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.badge-card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
 @keyframes bob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-10px)}}
 .floating-chip{position:absolute;background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:.55rem}
 .floating-chip svg{width:20px;height:20px;color:var(--gold)}
 .eyebrow svg{flex:none}
-.chip-1{left:-28px;bottom:40px;animation:float 6s ease-in-out infinite}
-.chip-2{right:-18px;top:30px;animation:float 7s ease-in-out infinite .8s}
+.chip-1{left:-28px;bottom:40px;animation:chip 6s ease-in-out infinite}
+.chip-2{right:-18px;top:30px;animation:chip 7s ease-in-out infinite .8s}
+@keyframes chip{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @media(max-width:880px){.hero{padding:3.2rem 0 4rem}.hero-grid{grid-template-columns:1fr;gap:3rem}.badge-card{width:min(280px,80%)}.chip-1{left:-14px}.chip-2{right:-10px}}
 
 /* SECTIONS */
@@ -112,7 +113,9 @@ h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.9rem);color:v
 .tab{background:#fff;border:0;border-radius:999px;padding:.65rem 1.2rem;font:600 .95rem "DM Sans";color:var(--navy);cursor:pointer;box-shadow:inset 0 0 0 1.5px rgba(28,55,103,.12);transition:all .25s}
 .tab:hover{box-shadow:inset 0 0 0 1.5px var(--gold)}
 .tab[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(28,55,103,.8)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
 .item{background:#fff;border-radius:var(--radius);padding:1.4rem 1.4rem 1.2rem;position:relative;transition:transform .3s,box-shadow .3s;box-shadow:0 2px 0 rgba(28,55,103,.04);overflow:hidden}
 .item::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform:scaleX(0);transform-origin:left;transition:transform .35s}
 .item:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
@@ -122,8 +125,9 @@ h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.9rem);color:v
 .item h3{font-family:"Playfair Display",serif;font-size:1.15rem;color:var(--navy);line-height:1.25}
 .item p{font-size:.92rem;color:var(--muted);margin:.35rem 0 .9rem}
 .item .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;font-weight:700;color:var(--gold)}
-.item .meta span:last-child{color:var(--muted);font-weight:500;transition:color .3s}
-.item:hover .meta span:last-child{color:var(--navy)}
+.item .ask{color:var(--navy);text-decoration:none;font-weight:700;display:inline-flex;gap:.3rem;align-items:center}
+.item .ask span{transition:transform .25s}
+.item .ask:hover span,.item:hover .ask span{transform:translateX(4px)}
 .panel[hidden]{display:none}
 .menu-note{text-align:center;margin-top:2rem;color:var(--muted);font-size:.95rem}
 
@@ -332,36 +336,36 @@ footer .script{font-size:1.5rem}
     </div>
 
     <div class="panel grid" id="choco">
-      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Black Nutella com morango</h3><p>Nutella, mousse de chocolate e pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com Ferrero</h3><p>Bolo de trufa com Ferrero, especialmente pra você.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Brigadeiro com moça</h3><p>Brigadeiro caseiro e leite condensado firme.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Floresta negra com morango</h3><p>Mousse branco com cerejas e mousse branco com morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Gargamel</h3><p>Trufa de chocolate ao leite, doce de leite e nozes.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com ganache de maracujá</h3><p>Trufa de chocolate com ganache de maracujá.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Black Nutella com morango</h3><p>Nutella, mousse de chocolate e pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Black%20Nutella%20com%20morango." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com Ferrero</h3><p>Bolo de trufa com Ferrero, especialmente pra você.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Trufa%20com%20Ferrero." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Brigadeiro com moça</h3><p>Brigadeiro caseiro e leite condensado firme.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Brigadeiro%20com%20mo%C3%A7a." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item reveal"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Floresta negra com morango</h3><p>Mousse branco com cerejas e mousse branco com morango.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Floresta%20negra%20com%20morango." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item reveal d1"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Gargamel</h3><p>Trufa de chocolate ao leite, doce de leite e nozes.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Gargamel." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item reveal d2"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Trufa com ganache de maracujá</h3><p>Trufa de chocolate com ganache de maracujá.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Trufa%20com%20ganache%20de%20maracuj%C3%A1." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
     </div>
 
     <div class="panel grid" id="branca" hidden>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Red velvet</h3><p>O clássico aveludado, especialmente feito pra você.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Pistache com morangos</h3><p>Creme de pistache, mousse de pistache e morangos.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Ninho com morango</h3><p>Ninho cremoso com pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Doce de leite com nozes</h3><p>Bolo de nozes com doce de leite.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Olho de sogra</h3><p>Cocada com doce de leite e mousse branco com ameixa.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Moça com nozes</h3><p>Leite condensado firme, mousse branca e nozes.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Red velvet</h3><p>O clássico aveludado, especialmente feito pra você.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Red%20velvet." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Pistache com morangos</h3><p>Creme de pistache, mousse de pistache e morangos.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Pistache%20com%20morangos." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Ninho com morango</h3><p>Ninho cremoso com pedaços de morango.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Ninho%20com%20morango." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Doce de leite com nozes</h3><p>Bolo de nozes com doce de leite.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Doce%20de%20leite%20com%20nozes." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Olho de sogra</h3><p>Cocada com doce de leite e mousse branco com ameixa.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Olho%20de%20sogra." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#cake"/></svg></div><h3>Moça com nozes</h3><p>Leite condensado firme, mousse branca e nozes.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Mo%C3%A7a%20com%20nozes." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
     </div>
 
     <div class="panel grid" id="tortas" hidden>
-      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Cheesecake de morango</h3><p>Base de biscoito, cheesecake e geleia de morango. Grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta trufada de chocolate</h3><p>Torta de chocolate feita com todo carinho.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Banoffee de doce de leite</h3><p>Biscoito, doce de leite, banana e mousse branco.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta holandesa</h3><p>Base de biscoito, mousse branco e chocolate.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Pudim de leite</h3><p>Com calda de caramelo, grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#slice"/></svg></div><h3>Fatias</h3><p>Fatias de 180 a 200 g pra matar a vontade na hora.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Cheesecake de morango</h3><p>Base de biscoito, cheesecake e geleia de morango. Grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Cheesecake%20de%20morango." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta trufada de chocolate</h3><p>Torta de chocolate feita com todo carinho.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Torta%20trufada%20de%20chocolate." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Banoffee de doce de leite</h3><p>Biscoito, doce de leite, banana e mousse branco.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Banoffee%20de%20doce%20de%20leite." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Torta holandesa</h3><p>Base de biscoito, mousse branco e chocolate.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Torta%20holandesa." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#pie"/></svg></div><h3>Pudim de leite</h3><p>Com calda de caramelo, grande ou individual.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Pudim%20de%20leite." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#slice"/></svg></div><h3>Fatias</h3><p>Fatias de 180 a 200 g pra matar a vontade na hora.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Fatias." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
     </div>
 
     <div class="panel grid" id="salgados" hidden>
-      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de carne</h3><p>Pacote com 25 unidades pra festa.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de pernil</h3><p>Pra completar a mesa do aniversário.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
-      <article class="item"><div class="dot"><svg><use href="#spark"/></svg></div><h3>Velas</h3><p>Números coloridos, estrelinhas, Júpiter e emojis de pavio mágico.</p><div class="meta"><span>Valor sob consulta</span><span>Encomende</span></div></article>
+      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de carne</h3><p>Pacote com 25 unidades pra festa.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Esfiha%20de%20carne." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#snack"/></svg></div><h3>Esfiha de pernil</h3><p>Pra completar a mesa do aniversário.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Esfiha%20de%20pernil." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
+      <article class="item"><div class="dot"><svg><use href="#spark"/></svg></div><h3>Velas</h3><p>Números coloridos, estrelinhas, Júpiter e emojis de pavio mágico.</p><div class="meta"><span>Valor sob consulta</span><a class="ask" href="https://wa.me/5511952144068?text=Ol%C3%A1!%20Quero%20saber%20do%20Velas." target="_blank" rel="noopener">Pedir <span aria-hidden="true">→</span></a></div></article>
     </div>
 
     <p class="menu-note">Tem muito mais sabor no cardápio completo. Pergunte pelo seu favorito no WhatsApp.</p>
@@ -425,7 +429,7 @@ footer .script{font-size:1.5rem}
       </div>
     </div>
     <div class="map reveal d1">
-      <iframe title="Mapa da Confeitaria Borges Jd. Tietê" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Senador%20Maynarde%20Gomes%2C%20856%2C%20Jardim%20Tiet%C3%AA%2C%20S%C3%A3o%20Paulo%20-%20SP&z=16&output=embed"></iframe>
+      <iframe title="Mapa da Confeitaria Borges Jd. Tietê" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Confeitaria%20Borges%20-%20Jd.%20Tiet%C3%AA%20%7C%20Bolos%20e%20Sobremesassrc="https://maps.google.com/maps?q=Rua%20Senador%20Maynarde%20Gomes%2C%20856%2C%20Jardim%20Tiet%C3%AA%2C%20S%C3%A3o%20Paulo%20-%20SP&z=16&output=embed"ll=-23.5936804,-46.4897855&z=16&output=embed"></iframe>
       <a class="btn btn-ghost btn-sm gm-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Confeitaria%20Borges%20Jd.%20Tiet%C3%AA&amp;query_place_id=ChIJn3GZ-yBnzpQRlzlTM5bw9R0" target="_blank" rel="noopener"><svg class="maps-ico" aria-hidden="true"><use href="#gmaps"/></svg>Abrir no Google Maps</a>
     </div>
   </div>
