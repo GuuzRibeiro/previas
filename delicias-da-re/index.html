@@ -69,7 +69,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .pill svg{width:20px;height:20px}
 .stars{color:#F5B400;letter-spacing:1px}
 .hero h1{font-size:clamp(2.6rem,6.2vw,4.8rem);font-weight:800;margin:1.3rem 0 .9rem;text-wrap:balance}
-.hero h1 .hl{color:var(--yellow);position:relative;white-space:nowrap}
+.hero h1 .hl{color:var(--yellow);position:relative;white-space:nowrap;display:inline-block}
 .hero h1 .hl svg{position:absolute;left:0;bottom:-.12em;width:100%;height:.3em;overflow:visible}
 .hero h1 .hl path{stroke:var(--yellow);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320;animation:draw 1s .7s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -89,13 +89,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 .snack{position:absolute;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 12px 12px rgba(0,0,0,.25))}
 .snack svg{width:100%;height:auto}
-.s1{width:20%;left:4%;top:20%}
+.s1{width:19%;left:2%;top:40%}
 .s2{width:22%;right:2%;top:30%;animation-delay:-2s}
 .s3{width:26%;left:8%;bottom:8%;animation-delay:-4s}
 .s4{width:24%;right:8%;bottom:6%;animation-delay:-1s}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(6deg)}}
 .badge{position:absolute;left:-2%;top:-2%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--yellow);color:var(--red-deep);display:grid;place-items:center;text-align:center;font-family:"Baloo 2";font-weight:800;line-height:.95;font-size:clamp(.85rem,1.6vw,1.05rem);box-shadow:0 14px 26px -14px rgba(0,0,0,.6);animation:spin 18s linear infinite}
-.badge b{display:block;font-size:1.9em}
+.badge b{display:block;font-size:1.3em;margin:.08em 0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .badge-inner{animation:spin 18s linear infinite reverse}
 .wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
@@ -127,10 +127,11 @@ section{padding:5.5rem 0}
 .cox-stage{position:relative;justify-self:center;width:min(300px,100%);aspect-ratio:1}
 .cox-stage .ring{position:absolute;inset:4%;border-radius:50%;border:2px dashed rgba(255,210,26,.5);animation:spin 30s linear infinite}
 .cox-stage .glow{position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle,rgba(255,210,26,.45),transparent 70%)}
-.cox-big{position:absolute;left:22%;top:12%;width:56%;cursor:pointer}
+.cox-big{position:absolute;left:18%;top:2%;width:64%;cursor:pointer;overflow:visible}
 .cox-big .half{transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
-.cox-big:hover .left,.cox-big:focus .left{transform:translateX(-10px) rotate(-6deg)}
-.cox-big:hover .right,.cox-big:focus .right{transform:translateX(10px) rotate(6deg)}
+.cox-big .half{transform-box:fill-box;transform-origin:50% 100%}
+.cox-stage:hover .left,.cox-stage.open .left{transform:translateX(-14px) rotate(-8deg)}
+.cox-stage:hover .right,.cox-stage.open .right{transform:translateX(14px) rotate(8deg)}
 .steam path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:0;animation:steam 3s ease-in-out infinite}
 .steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
 @keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-16px)}}
@@ -406,18 +407,27 @@ footer .brand svg{width:200px}
         <div class="quote">“As crianças adoram as mini coxinhas, bolinhas de queijo, presunto e queijo”<small><svg aria-hidden="true"><use href="#google"/></svg>Cliente no Google</small></div>
         <a class="btn btn-yellow" href="https://wa.me/5511963422679?text=Ol%C3%A1%2C%20Del%C3%ADcias%20da%20R%C3%AA!%20Quero%20pedir%20mini%20coxinhas." target="_blank" rel="noopener">Quero mini coxinhas</a>
       </div>
-      <div class="cox-stage" aria-hidden="true">
+      <div class="cox-stage" aria-hidden="true" onclick="this.classList.toggle('open')">
         <div class="glow"></div><div class="ring"></div>
-        <svg class="cox-big" viewBox="0 0 140 170" tabindex="-1">
-          <g class="steam" transform="translate(0 0)"><path d="M56 26 q-6 -8 0 -16 q6 -8 0 -16"/><path d="M70 22 q-6 -8 0 -16 q6 -8 0 -16"/><path d="M84 26 q-6 -8 0 -16 q6 -8 0 -16"/></g>
-          <g transform="translate(0 30)">
-            <ellipse cx="70" cy="62" rx="22" ry="40" fill="#F6E1B8"/>
-            <g fill="#E7B98A"><circle cx="64" cy="48" r="5"/><circle cx="76" cy="62" r="6"/><circle cx="64" cy="76" r="5"/><circle cx="78" cy="88" r="4"/><circle cx="70" cy="34" r="4"/></g>
-            <g class="half left"><path d="M70 0 C62 0 57 10 51 24 C43 44 28 60 28 82 C28 100 46 110 70 110 Z" fill="#E59A2F"/><path d="M70 0C62 0 57 10 51 24C43 44 28 60 28 82c0 7 3 12 8 16-2-20 8-42 18-64 5-12 8-22 16-34z" fill="#F4B54B"/><g fill="#A9561A" opacity=".55"><circle cx="52" cy="58" r="2.2"/><circle cx="44" cy="84" r="2"/><circle cx="60" cy="96" r="2.2"/></g></g>
-            <g class="half right"><path d="M70 0 C78 0 83 10 89 24 C97 44 112 60 112 82 C112 100 94 110 70 110 Z" fill="#D98A26"/><g fill="#A9561A" opacity=".55"><circle cx="86" cy="52" r="2"/><circle cx="96" cy="80" r="2.4"/><circle cx="82" cy="98" r="2"/></g></g>
+        <svg class="cox-big" viewBox="0 0 160 210">
+          <g class="steam"><path d="M64 46 q-7 -9 0 -18 q7 -9 0 -18"/><path d="M80 40 q-7 -9 0 -18 q7 -9 0 -18"/><path d="M96 46 q-7 -9 0 -18 q7 -9 0 -18"/></g>
+          <ellipse cx="80" cy="198" rx="48" ry="8" fill="#000" opacity=".18"/>
+          <g transform="translate(0 52)">
+            <path d="M80 18 C72 30 62 56 58 80 C54 106 62 128 80 132 C98 128 106 106 102 80 C98 56 88 30 80 18Z" fill="#F7E6C4"/>
+            <g stroke="#E0B88A" stroke-width="3" stroke-linecap="round" fill="none"><path d="M70 64 l8 6"/><path d="M84 58 l-6 8"/><path d="M68 88 l10 4"/><path d="M90 84 l-8 6"/><path d="M74 108 l8 -4"/><path d="M88 104 l-4 8"/></g>
+            <ellipse cx="80" cy="96" rx="9" ry="12" fill="#FFF8E6"/>
+            <g class="half left">
+              <path d="M80 0 C74 0 70 6 66 16 C58 36 40 60 34 84 C28 112 44 140 80 142 Z" fill="#E08E28"/>
+              <path d="M80 0 C74 0 70 6 66 16 C58 36 40 60 34 84 C31 98 34 112 42 122 C40 100 48 74 60 50 C68 32 74 16 80 4Z" fill="#F2B14A"/>
+              <g fill="#9E4F15" opacity=".5"><circle cx="62" cy="44" r="2"/><circle cx="52" cy="70" r="2.4"/><circle cx="66" cy="78" r="1.8"/><circle cx="44" cy="96" r="2.2"/><circle cx="60" cy="104" r="2"/><circle cx="52" cy="124" r="2.2"/><circle cx="70" cy="130" r="1.8"/><circle cx="72" cy="56" r="1.6"/><circle cx="72" cy="20" r="1.6"/></g>
+            </g>
+            <g class="half right">
+              <path d="M80 0 C86 0 90 6 94 16 C102 36 120 60 126 84 C132 112 116 140 80 142 Z" fill="#D27F1F"/>
+              <g fill="#9E4F15" opacity=".5"><circle cx="96" cy="40" r="2"/><circle cx="108" cy="66" r="2.4"/><circle cx="94" cy="80" r="1.8"/><circle cx="116" cy="94" r="2.2"/><circle cx="100" cy="108" r="2"/><circle cx="108" cy="126" r="2.2"/><circle cx="90" cy="132" r="1.8"/><circle cx="88" cy="22" r="1.6"/></g>
+            </g>
           </g>
         </svg>
-        <span class="tip">passe o mouse ou toque</span>
+        <span class="tip">passe o mouse ou toque pra abrir</span>
       </div>
     </div>
   </div>
