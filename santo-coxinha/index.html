@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1C2645">
+<title>Santo Coxinha Confeitaria · Salgados, docinhos, bolos e tortas na Vila Matilde</title>
+<meta name="description" content="Santo Coxinha Confeitaria, Vila Matilde (SP): salgados de festa, docinhos, bolos e tortas. Encomendas pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1C2645; --navy-2:#2A3760; --navy-3:#3B4A7A;
+  --blush:#F5E3E1; --blush-2:#EBCBC8; --rose:#D9A3A0;
+  --wine:#7B2C35; --wine-2:#9A3C46;
+  --cream:#FCF8F5; --marble:#F4F1EE; --ink:#1A1F33; --muted:#5D6479;
+  --choc:#4A2A1F; --choc-2:#6B3D2C; --gold:#C99A5B; --crust:#C9772F;
+  --wa:#25D366; --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit}
+.serif{font-family:"Gloock",Georgia,serif;font-weight:400}
+.mono{font-family:"DM Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.3rem}
+.demo{background:var(--wine);color:#fff;font-size:.8rem;text-align:center;padding:.5rem 1rem;font-weight:600;letter-spacing:.01em}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border:0;border-radius:999px;font:700 1rem/1 "Manrope",sans-serif;padding:1rem 1.55rem;text-decoration:none;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background .3s,color .3s;white-space:nowrap}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -12px rgba(37,211,102,.75)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 18px 32px -14px rgba(37,211,102,.85)}
+.btn-line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff;transform:translateY(-3px)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{transform:translateY(-3px);box-shadow:0 14px 28px -14px rgba(0,0,0,.5)}
+.btn-sm{padding:.7rem 1.1rem;font-size:.9rem}
+.btn-sm svg{width:19px;height:19px}
+
+/* topo */
+nav{position:sticky;top:0;z-index:30;background:rgba(252,248,245,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(28,38,69,.07)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.brand .seal{width:52px;height:52px;flex:none;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.brand:hover .seal{transform:rotate(-12deg) scale(1.05)}
+.brand b{display:block;font-family:"Gloock",serif;font-weight:400;font-size:1.32rem;line-height:1;color:var(--navy)}
+.brand small{display:block;font-family:"DM Mono",monospace;font-size:.68rem;letter-spacing:.22em;color:var(--wine);margin-top:.25rem}
+.links{display:flex;gap:1.8rem;font-weight:600;font-size:.93rem;color:var(--navy)}
+.links a{text-decoration:none;position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.links a:hover::after{transform:scaleX(1)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 5.5rem;
+  background:
+    radial-gradient(800px 520px at 88% 18%,rgba(235,203,200,.75),transparent 62%),
+    radial-gradient(600px 420px at -5% 95%,rgba(245,227,225,.9),transparent 60%),
+    var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:
+    linear-gradient(115deg,transparent 40%,rgba(28,38,69,.05) 41%,transparent 42.5%),
+    linear-gradient(160deg,transparent 62%,rgba(28,38,69,.04) 63%,transparent 64%),
+    linear-gradient(80deg,transparent 20%,rgba(123,44,53,.035) 21%,transparent 22.5%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.84rem;font-weight:700;color:var(--navy);box-shadow:0 1px 0 rgba(28,38,69,.06),0 6px 16px -10px rgba(28,38,69,.35)}
+.chip .st{color:#E7A530;letter-spacing:1px}
+.chip svg{width:16px;height:16px}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:#2DB36A;box-shadow:0 0 0 0 rgba(45,179,106,.6);animation:pulse 2s infinite}
+.chip.closed .dot{background:#B9504F;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(45,179,106,0)}100%{box-shadow:0 0 0 0 rgba(45,179,106,0)}}
+.hero h1{font-family:"Gloock",serif;font-weight:400;font-size:clamp(2.7rem,6.2vw,5rem);line-height:1;color:var(--navy);margin:1.3rem 0 1rem;letter-spacing:-.01em}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 em{font-style:normal;color:var(--wine)}
+@keyframes up{to{transform:none}}
+.tagline{font-family:"Caveat",cursive;font-size:1.9rem;color:var(--wine);display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem}
+.tagline svg{width:26px;height:26px;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.lead{font-size:1.13rem;max-width:33rem;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+
+/* caixa de docinhos */
+.box-art{position:relative;width:100%;max-width:470px;justify-self:center;aspect-ratio:1/1.02}
+.box{position:absolute;inset:7% 6% 4% 8%;transform:rotate(-6deg);animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}
+.box svg{width:100%;height:100%;filter:drop-shadow(0 36px 40px rgba(28,38,69,.28))}
+.pop{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .6s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes pop{to{transform:scale(1)}}
+.ring-txt{transform-box:fill-box;transform-origin:center;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fl{position:absolute;animation:bob 6s ease-in-out infinite}
+.fl svg{width:100%;height:100%;filter:drop-shadow(0 16px 16px rgba(28,38,69,.22))}
+.fl.c1{width:27%;left:-4%;bottom:4%;animation-delay:-2s}
+.fl.c2{width:23%;right:-3%;top:2%;animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(5deg)}}
+
+/* faixa */
+.marquee{background:var(--navy);color:#fff;overflow:hidden;white-space:nowrap;padding:1.05rem 0;font-family:"Gloock",serif;font-size:1.35rem}
+.marquee .track{display:inline-flex;animation:mq 34s linear infinite}
+.marquee span{margin:0 1.3rem}
+.marquee i{font-style:normal;color:var(--blush-2);font-size:1rem;align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* seções */
+section{padding:6rem 0}
+.head{max-width:44rem;margin-bottom:2.8rem}
+.kicker{font-family:"DM Mono",monospace;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--wine)}
+h2{font-family:"Gloock",serif;font-weight:400;font-size:clamp(2.05rem,4.2vw,3.2rem);line-height:1.06;color:var(--navy);margin:.55rem 0 .9rem}
+.head p{color:var(--muted);font-size:1.05rem}
+
+/* cardápio */
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{position:relative;background:#fff;border-radius:var(--r);padding:1.5rem 1.5rem 1.6rem;border:1px solid rgba(28,38,69,.06);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);box-shadow:0 28px 44px -26px rgba(28,38,69,.45)}
+.card .ill{height:138px;border-radius:16px;display:grid;place-items:center;margin-bottom:1.2rem;position:relative;overflow:hidden}
+.card .ill::after{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.65),transparent 45%);transition:transform .6s}
+.card:hover .ill::after{transform:translate(12%,10%)}
+.card .ill svg{width:96px;height:96px;transition:transform .55s cubic-bezier(.3,1.5,.5,1);position:relative;z-index:1}
+.card:hover .ill svg{transform:scale(1.12) rotate(-7deg)}
+.i1{background:linear-gradient(140deg,#F7DDBF,#E9B27B)}
+.i2{background:linear-gradient(140deg,#F5E3E1,#DDA9A5)}
+.i3{background:linear-gradient(140deg,#E6E9F3,#B7C0DB)}
+.i4{background:linear-gradient(140deg,#F8EBC8,#E3C27A)}
+.card h3{font-family:"Gloock",serif;font-weight:400;font-size:1.45rem;color:var(--navy);margin-bottom:.35rem}
+.card p{font-size:.94rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.9rem}
+.tags span{font-size:.74rem;font-weight:700;background:var(--marble);color:var(--navy-2);border-radius:999px;padding:.28rem .65rem}
+.card .ask{margin-top:auto;padding-top:1.1rem;font-weight:700;font-size:.9rem;color:var(--wine);text-decoration:none;display:inline-flex;align-items:center;gap:.35rem}
+.card .ask svg{width:18px;height:18px;transition:transform .3s}
+.card .ask:hover svg{transform:translateX(4px)}
+.note{margin-top:1.6rem;display:flex;align-items:center;gap:.6rem;color:var(--muted);font-size:.93rem}
+.note svg{width:20px;height:20px;color:var(--wine);flex:none}
+
+/* destaque torta */
+.feature{background:var(--blush);border-radius:34px;margin:0 1.3rem;padding:4.5rem 0;position:relative;overflow:hidden}
+.feature .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.feature blockquote{font-family:"Gloock",serif;font-size:clamp(1.6rem,3.3vw,2.5rem);line-height:1.18;color:var(--navy)}
+.feature blockquote span{color:var(--wine)}
+.feature cite{display:block;margin-top:1rem;font-style:normal;font-family:"DM Mono",monospace;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}
+.slice-wrap{position:relative;max-width:360px;justify-self:center;width:100%}
+.slice-wrap svg{width:100%;height:auto;filter:drop-shadow(0 30px 30px rgba(123,44,53,.25));animation:floaty2 6s ease-in-out infinite}
+@keyframes floaty2{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.drop{animation:drip 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:top}
+@keyframes drip{0%,60%,100%{transform:scaleY(1)}75%{transform:scaleY(1.35)}}
+
+/* festa */
+.festa .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:3.2rem;align-items:start}
+.steps{list-style:none;display:grid;gap:.9rem;margin-top:1.8rem;counter-reset:s}
+.steps li{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid rgba(28,38,69,.07);border-radius:18px;padding:1.05rem 1.2rem}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"Gloock",serif;font-size:1.05rem}
+.steps b{display:block;color:var(--navy)}
+.steps span{font-size:.92rem;color:var(--muted)}
+.builder{background:var(--navy);color:#fff;border-radius:28px;padding:2rem;position:relative;overflow:hidden;box-shadow:0 40px 60px -40px rgba(28,38,69,.8)}
+.builder::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-110px;top:-110px;border:1px dashed rgba(245,227,225,.25)}
+.builder h3{font-family:"Gloock",serif;font-weight:400;font-size:1.75rem}
+.builder>p{color:#C9CFE3;font-size:.95rem;margin-bottom:1.2rem}
+.lbl{display:block;font-family:"DM Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blush-2);margin:1.1rem 0 .55rem}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.55rem .95rem;font-size:.9rem;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);cursor:pointer;transition:all .25s;user-select:none}
+.opt span::before{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);transition:all .25s}
+.opt input:checked+span{background:var(--blush);color:var(--navy);border-color:var(--blush)}
+.opt input:checked+span::before{background:var(--wine);border-color:var(--wine);box-shadow:inset 0 0 0 3px var(--blush)}
+.opt input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.stepper{display:flex;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden}
+.stepper button{width:46px;height:48px;border:0;background:transparent;color:#fff;font-size:1.3rem;cursor:pointer;transition:background .2s}
+.stepper button:hover{background:rgba(255,255,255,.1)}
+.stepper input,.datef{width:100%;height:48px;border:0;background:transparent;color:#fff;font:600 1.05rem "Manrope",sans-serif;text-align:center;-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button{-webkit-appearance:none}
+.datef{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:0 .8rem;color-scheme:dark}
+.preview{margin:1.3rem 0 1.1rem;background:#E7F8EE;color:#14382A;border-radius:16px 16px 16px 4px;padding:.9rem 1rem;font-size:.92rem;line-height:1.5;position:relative;white-space:pre-line}
+.preview::before{content:"Prévia da mensagem";display:block;font-family:"DM Mono",monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#1C7A47;margin-bottom:.3rem}
+.builder .btn-wa{width:100%}
+.fine{font-size:.8rem;color:#AEB6D1;margin-top:.7rem;text-align:center}
+
+/* avaliações */
+.reviews{background:var(--marble)}
+.score-row{display:grid;grid-template-columns:330px 1fr;gap:1.4rem;align-items:start}
+.score{background:#fff;border-radius:var(--r);padding:1.8rem;border:1px solid rgba(28,38,69,.06)}
+.big{font-family:"Gloock",serif;font-size:5.4rem;line-height:1;color:var(--navy)}
+.score .st{color:#E7A530;font-size:1.4rem;letter-spacing:2px}
+.score p{color:var(--muted);font-weight:600;margin:.2rem 0 1rem}
+.bars{display:grid;gap:.4rem}
+.bar{display:grid;grid-template-columns:14px 1fr 30px;gap:.6rem;align-items:center;font-size:.82rem;font-weight:700;color:var(--muted)}
+.bar i{height:8px;border-radius:99px;background:#EEE9E6;overflow:hidden}
+.bar b{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#E7A530,#F2C062);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.in .bar b{width:var(--w)}
+.bar em{font-style:normal;text-align:right}
+.g{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.2rem;font-weight:700;font-size:.88rem;color:var(--navy)}
+.g svg{width:20px;height:20px}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.q{background:#fff;border-radius:var(--r);padding:1.5rem 1.6rem;border:1px solid rgba(28,38,69,.06);position:relative;transition:transform .4s}
+.q:hover{transform:translateY(-5px) rotate(-.4deg)}
+.q::before{content:"\201C";position:absolute;right:1.2rem;top:.2rem;font-family:"Gloock",serif;font-size:4.5rem;color:var(--blush-2);line-height:1}
+.q .st{color:#E7A530;letter-spacing:1px;font-size:.95rem}
+.q p{font-family:"Gloock",serif;font-size:1.13rem;line-height:1.38;color:var(--navy);margin:.5rem 0 .7rem;position:relative}
+.q small{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--wine)}
+.topics{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;align-items:center}
+.topics em{font-style:normal;font-size:.86rem;color:var(--muted);font-weight:600;margin-right:.2rem}
+.topics span{background:#fff;border:1px solid rgba(28,38,69,.08);border-radius:999px;padding:.35rem .8rem;font-size:.84rem;font-weight:700;color:var(--navy)}
+.topics span b{color:var(--wine);margin-left:.3rem}
+
+/* loja */
+.where{display:grid;grid-template-columns:1fr 1.1fr;gap:2.4rem;align-items:stretch}
+.info-row{display:flex;gap:1rem;margin-bottom:1.4rem}
+.info-row>svg{width:46px;height:46px;flex:none;padding:12px;border-radius:14px;background:var(--blush);color:var(--wine)}
+.info-row strong{display:block;color:var(--navy);font-size:1.05rem}
+.info-row span{color:var(--muted)}
+.now{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:800;border-radius:999px;padding:.2rem .6rem;margin:.35rem 0 .5rem;background:#E3F5EA;color:#1B6B3E}
+.now.closed{background:#F6E2E1;color:var(--wine)}
+.hours{list-style:none;display:grid;gap:.15rem;max-width:300px;font-size:.93rem}
+.hours li{display:flex;justify-content:space-between;color:var(--muted);padding:.2rem .5rem;border-radius:8px}
+.hours li.today{background:var(--blush);color:var(--navy);font-weight:800}
+.perks{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1.4rem}
+.perks span{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid rgba(28,38,69,.08);border-radius:999px;padding:.45rem .85rem;font-size:.86rem;font-weight:700;color:var(--navy)}
+.perks svg{width:17px;height:17px;color:var(--wine)}
+.map{position:relative;border-radius:26px;overflow:hidden;min-height:430px;background:var(--marble);box-shadow:0 30px 50px -36px rgba(28,38,69,.6)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85)}
+.gm-btn{position:absolute;left:14px;bottom:14px;z-index:2;background:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.35)}
+
+/* final */
+.final{background:var(--navy);color:#fff;border-radius:34px;padding:3.6rem 2.4rem;display:grid;grid-template-columns:auto 1fr;gap:2.6rem;align-items:center;position:relative;overflow:hidden}
+.final::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-160px;bottom:-200px;background:radial-gradient(circle,rgba(245,227,225,.18),transparent 65%)}
+.final .seal-xl{width:170px;height:170px}
+.final h2{color:#fff}
+.final h2 span{color:var(--blush-2)}
+.final p{color:#C9CFE3;font-size:1.05rem}
+.final .cta{margin-top:1.4rem}
+
+footer{padding:2.8rem 0 6rem;text-align:center;color:var(--muted);font-size:.86rem}
+footer .brand{justify-content:center;margin-bottom:.9rem}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:34px;height:34px;color:#fff}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}
+@keyframes ping{75%,100%{transform:scale(1.6);opacity:0}}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+@media (max-width:1000px){
+  .menu{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap,.festa .wrap,.feature .wrap,.where{grid-template-columns:1fr}
+  .box-art{max-width:380px}
+  .score-row{grid-template-columns:1fr}
+  .final{grid-template-columns:1fr;text-align:center}
+  .final .seal-xl{margin:0 auto;width:130px;height:130px}
+  .final .cta{justify-content:center}
+}
+@media (max-width:640px){
+  .links{display:none}
+  nav .wrap{height:66px}
+  .brand .seal{width:44px;height:44px}
+  .brand b{font-size:1.15rem}
+  .hero{padding:2.6rem 0 4rem}
+  section{padding:4.2rem 0}
+  .menu,.quotes{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .feature{margin:0 .6rem;border-radius:26px;padding:3.4rem 0}
+  .builder{padding:1.5rem}
+  .cta .btn{width:100%}
+  nav .btn span{display:none}
+  .final{padding:2.6rem 1.4rem}
+  .map{min-height:340px}
+  .gm-btn{left:50%;transform:translateX(-50%);bottom:12px}
+  .gm-btn:hover{transform:translate(-50%,-3px)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .pop,.hero h1 .w>span{transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Prévia de demonstração feita por Gui, designer. Não é o site oficial.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="google" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></symbol>
+    <symbol id="gmaps" viewBox="0 0 24 24"><path fill="#34A853" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/><path fill="#EA4335" d="M12 2a7 7 0 0 0-7 7c0 1.3.4 2.7 1 4l6-6.6V2z"/><path fill="#4285F4" d="M12 2v4.4L18 13c.6-1.3 1-2.7 1-4a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></g></symbol>
+    <symbol id="truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></g></symbol>
+    <symbol id="party" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l5-14 9 9-14 5z"/><path d="M14 4l1 2M19 9l2-1M17 3l-1 3 3-1"/></g></symbol>
+    <symbol id="access" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"/><path d="M8 9h8M12 9v5l-3 6M12 14l3 6"/></g></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.1"/></g></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+    <!-- selo da marca: recriado a partir do perfil do Google (círculo marinho, letras brancas) -->
+    <symbol id="seal" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="58" fill="#1C2645"/>
+      <circle cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-width="1.1" opacity=".75"/>
+      <circle cx="10" cy="60" r="1.6" fill="#fff" opacity=".8"/><circle cx="110" cy="60" r="1.6" fill="#fff" opacity=".8"/>
+      <text x="60" y="58" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="26" fill="#fff">Santo</text>
+      <text x="60" y="82" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="23" fill="#fff">Coxinha</text>
+      <text x="76" y="93" text-anchor="middle" font-family="'DM Mono',monospace" font-size="6.4" letter-spacing=".6" fill="#F5E3E1">confeitaria</text>
+    </symbol>
+
+    <!-- coxinha -->
+    <symbol id="cx" viewBox="0 0 100 110">
+      <defs><radialGradient id="cxg" cx=".38" cy=".32" r=".85"><stop offset="0" stop-color="#F4C27A"/><stop offset=".55" stop-color="#D98A3D"/><stop offset="1" stop-color="#A9571F"/></radialGradient></defs>
+      <path d="M50 6c7 0 10 7 13 15 8 21 27 36 27 56 0 16-18 26-40 26S10 93 10 77c0-20 19-35 27-56 3-8 6-15 13-15z" fill="url(#cxg)"/>
+      <g fill="#8A4514" opacity=".45"><circle cx="36" cy="62" r="1.8"/><circle cx="57" cy="50" r="1.6"/><circle cx="64" cy="76" r="2"/><circle cx="43" cy="86" r="1.6"/><circle cx="28" cy="78" r="1.5"/><circle cx="74" cy="86" r="1.7"/><circle cx="51" cy="70" r="1.4"/><circle cx="49" cy="35" r="1.5"/><circle cx="68" cy="62" r="1.3"/></g>
+      <path d="M44 15c-4 7-8 20-14 30" stroke="#FCE3BC" stroke-width="4" stroke-linecap="round" fill="none" opacity=".75"/>
+    </symbol>
+    <!-- docinho na forminha -->
+    <symbol id="doce" viewBox="0 0 100 100">
+      <path d="M20 56h60l-7 32H27z" fill="#1C2645"/>
+      <path d="M20 56l7 32M31 56l3 32M42 56l1.5 32M58 56l-1.5 32M69 56l-3 32M80 56l-7 32" stroke="#3B4A7A" stroke-width="2"/>
+      <circle cx="50" cy="46" r="24" fill="#4A2A1F"/>
+      <path d="M33 40c6-10 26-12 34 0" stroke="#7A4A35" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+      <g fill="#6B3D2C"><circle cx="38" cy="38" r="2.6"/><circle cx="52" cy="32" r="2.4"/><circle cx="62" cy="42" r="2.6"/><circle cx="45" cy="50" r="2.4"/><circle cx="58" cy="55" r="2.3"/><circle cx="36" cy="52" r="2.2"/></g>
+    </symbol>
+    <!-- bolo -->
+    <symbol id="bolo" viewBox="0 0 100 100">
+      <rect x="18" y="44" width="64" height="40" rx="7" fill="#fff"/>
+      <path d="M18 54c5 6 9 6 13 0s9 6 13 0 9 6 13 0 9 6 13 0 8 6 12 0" fill="none" stroke="#F5E3E1" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#fff" stroke="#EBCBC8" stroke-width="1.5"><circle cx="24" cy="44" r="5"/><circle cx="35" cy="44" r="5"/><circle cx="46" cy="44" r="5"/><circle cx="57" cy="44" r="5"/><circle cx="68" cy="44" r="5"/><circle cx="78" cy="44" r="4.5"/></g>
+      <g style="color:#7B2C35"><use href="#heart" x="28" y="64" width="8" height="8"/><use href="#heart" x="46" y="68" width="8" height="8"/><use href="#heart" x="64" y="64" width="8" height="8"/></g>
+      <rect x="12" y="82" width="76" height="7" rx="3.5" fill="#1C2645"/>
+      <rect x="47" y="22" width="6" height="16" rx="2" fill="#C99A5B"/>
+      <path d="M50 10c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#E7A530"/>
+    </symbol>
+    <!-- fatia de torta -->
+    <symbol id="torta" viewBox="0 0 100 100">
+      <path d="M12 70L84 40v34L12 86z" fill="#F2D27A"/>
+      <path d="M12 70L84 40v8L12 78z" fill="#4A2A1F"/>
+      <path d="M12 78L84 48v10L12 88z" fill="#F6E3A2"/>
+      <path d="M12 86L84 56v18L12 90z" fill="#D9A55E"/>
+      <path d="M12 70L84 40 60 30 12 62z" fill="#5A3324"/>
+      <g fill="#F2C94C"><circle cx="40" cy="50" r="3.2"/><circle cx="56" cy="43" r="2.8"/><circle cx="30" cy="58" r="2.6"/></g>
+      <g fill="#1F1209"><circle cx="40" cy="50" r="1"/><circle cx="56" cy="43" r="1"/><circle cx="30" cy="58" r=".9"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Santo Coxinha Confeitaria, início">
+      <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+      <span><b>Santo Coxinha</b><small>confeitaria</small></span>
+    </a>
+    <div class="links"><a href="#cardapio">Cardápio</a><a href="#festa">Festas</a><a href="#avaliacoes">Avaliações</a><a href="#loja">Loja</a></div>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>Pedir no WhatsApp</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="wrap">
+    <div>
+      <div class="chips">
+        <span class="chip"><span class="st">★★★★★</span>4,9 no Google · 144 avaliações</span>
+        <span class="chip" id="open-chip" hidden><span class="dot"></span><span id="open-txt"></span></span>
+      </div>
+      <h1><span class="w"><span>Salgado</span></span> <span class="w"><span style="animation-delay:.08s">de</span></span> <span class="w"><span style="animation-delay:.16s">festa,</span></span><br><span class="w"><span style="animation-delay:.26s"><em>doce</em></span></span> <span class="w"><span style="animation-delay:.34s"><em>com</em></span></span> <span class="w"><span style="animation-delay:.42s"><em>carinho.</em></span></span></h1>
+      <p class="tagline reveal"><svg aria-hidden="true" style="color:var(--wine)"><use href="#heart"/></svg>que seja doce</p>
+      <p class="lead reveal d1">Confeitaria na Vila Matilde com coxinha, kibe, docinhos, bolos e tortas. Passe na loja, peça pelo Keeta ou encomende a sua festa direto pelo WhatsApp.</p>
+      <div class="cta reveal d2">
+        <a class="btn btn-wa" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar pelo WhatsApp</a>
+        <a class="btn btn-line" href="#cardapio">Ver o cardápio</a>
+      </div>
+    </div>
+
+    <div class="box-art" aria-hidden="true">
+      <div class="box">
+        <svg viewBox="0 0 400 420">
+          <defs>
+            <radialGradient id="br" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#7A4A35"/><stop offset="1" stop-color="#3A1F15"/></radialGradient>
+            <radialGradient id="bj" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#E9E0D2"/></radialGradient>
+            <radialGradient id="cn" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#D9AE7C"/><stop offset="1" stop-color="#9C6B3E"/></radialGradient>
+            <path id="ringp" d="M262,326 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/>
+          </defs>
+          <!-- caixa -->
+          <rect x="18" y="18" width="364" height="384" rx="20" fill="#fff"/>
+          <rect x="34" y="34" width="332" height="352" rx="12" fill="#F1ECE8"/>
+          <!-- forminhas e docinhos 3x3 -->
+          <g id="grid">
+            <g class="cell" transform="translate(90 92)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#br)" style="animation-delay:.3s"/></g>
+            <g class="cell" transform="translate(200 92)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#bj)" style="animation-delay:.4s"/></g>
+            <g class="cell" transform="translate(310 92)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#br)" style="animation-delay:.5s"/></g>
+            <g class="cell" transform="translate(90 202)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#cn)" style="animation-delay:.6s"/></g>
+            <g class="cell" transform="translate(200 202)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#br)" style="animation-delay:.7s"/></g>
+            <g class="cell" transform="translate(310 202)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#bj)" style="animation-delay:.8s"/></g>
+            <g class="cell" transform="translate(90 312)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#bj)" style="animation-delay:.9s"/></g>
+            <g class="cell" transform="translate(200 312)"><circle r="46" fill="#2A1A14"/><circle class="pop" r="38" fill="url(#cn)" style="animation-delay:1s"/></g>
+          </g>
+          <!-- confeitos -->
+          <g fill="#6B3D2C">
+            <circle cx="80" cy="82" r="3"/><circle cx="98" cy="78" r="2.6"/><circle cx="92" cy="100" r="2.8"/><circle cx="76" cy="98" r="2.4"/>
+            <circle cx="300" cy="82" r="3"/><circle cx="318" cy="88" r="2.6"/><circle cx="306" cy="104" r="2.8"/>
+            <circle cx="190" cy="192" r="3"/><circle cx="208" cy="196" r="2.6"/><circle cx="198" cy="214" r="2.8"/><circle cx="214" cy="210" r="2.2"/>
+          </g>
+          <g fill="#C9B9A4"><circle cx="192" cy="86" r="2"/><circle cx="206" cy="98" r="2"/><circle cx="302" cy="196" r="2"/><circle cx="316" cy="208" r="2"/><circle cx="84" cy="306" r="2"/><circle cx="98" cy="318" r="2"/></g>
+          <path d="M76 196c8-8 22-8 30 0M186 306c8-8 22-8 30 0" stroke="#F2D3A8" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+          <!-- etiqueta da marca (como na embalagem) -->
+          <g>
+            <rect x="244" y="232" width="36" height="58" fill="#F5E3E1"/>
+            <circle cx="262" cy="236" r="30" fill="#F5E3E1" stroke="#7B2C35" stroke-width="1"/>
+            <use href="#heart" x="252" y="224" width="20" height="20" fill="#7B2C35" style="color:#7B2C35"/>
+            <text x="262" y="258" text-anchor="middle" font-family="'DM Mono',monospace" font-size="6" letter-spacing="1" fill="#7B2C35">QUE SEJA DOCE</text>
+            <circle cx="262" cy="326" r="54" fill="#F5E3E1"/>
+            <circle cx="262" cy="326" r="49" fill="none" stroke="#7B2C35" stroke-width=".9"/>
+            <g class="ring-txt"><text font-family="'DM Mono',monospace" font-size="6.3" letter-spacing="2.6" fill="#B98488"><textPath href="#ringp">SANTO COXINHA · CONFEITARIA · VILA MATILDE ·</textPath></text></g>
+            <text x="262" y="323" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="22" fill="#7B2C35">Santo</text>
+            <text x="262" y="344" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="20" fill="#7B2C35">Coxinha</text>
+            <text x="276" y="354" text-anchor="middle" font-family="'DM Mono',monospace" font-size="5.6" letter-spacing=".8" fill="#7B2C35">confeitaria</text>
+          </g>
+          <!-- reflexo da tampa -->
+          <path d="M18 120L120 18h70L18 190z" fill="#fff" opacity=".22"/>
+        </svg>
+      </div>
+      <div class="fl c1"><svg><use href="#cx"/></svg></div>
+      <div class="fl c2"><svg><use href="#doce"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Coxinha</span><i>♥</i><span>Kibe recheado</span><i>♥</i><span>Bolinho de queijo</span><i>♥</i><span>Mini hambúrguer</span><i>♥</i><span>Docinhos</span><i>♥</i><span>Bolos</span><i>♥</i><span>Tortas doces</span><i>♥</i><span>Bolo revelação</span><i>♥</i>
+  <span>Coxinha</span><i>♥</i><span>Kibe recheado</span><i>♥</i><span>Bolinho de queijo</span><i>♥</i><span>Mini hambúrguer</span><i>♥</i><span>Docinhos</span><i>♥</i><span>Bolos</span><i>♥</i><span>Tortas doces</span><i>♥</i><span>Bolo revelação</span><i>♥</i>
+</div></div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Cardápio</span>
+      <h2>Do salgado ao doce, a mesa toda</h2>
+      <p>O que os clientes mais pedem, do balcão às encomendas de festa. Pergunte pelo WhatsApp os sabores e tamanhos do dia.</p>
+    </div>
+    <div class="menu">
+      <article class="card reveal">
+        <div class="ill i1"><svg aria-hidden="true"><use href="#cx"/></svg></div>
+        <h3>Salgados</h3>
+        <p>A coxinha que dá nome à casa e os salgados de festa, os mais citados nas avaliações.</p>
+        <div class="tags"><span>Coxinha</span><span>Kibe recheado</span><span>Bolinho de queijo</span><span>Mini hambúrguer</span></div>
+        <a class="ask" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Quero%20saber%20dos%20salgados." target="_blank" rel="noopener">Perguntar <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </article>
+      <article class="card reveal d1">
+        <div class="ill i2"><svg aria-hidden="true"><use href="#doce"/></svg></div>
+        <h3>Docinhos</h3>
+        <p>Docinhos caprichados pra mesa da festa ou pra dar de presente na caixinha.</p>
+        <div class="tags"><span>Festa</span><span>Caixinhas</span><span>Presente</span></div>
+        <a class="ask" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Quero%20saber%20dos%20docinhos." target="_blank" rel="noopener">Perguntar <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </article>
+      <article class="card reveal d2">
+        <div class="ill i3"><svg aria-hidden="true"><use href="#bolo"/></svg></div>
+        <h3>Bolos</h3>
+        <p>Bolo de aniversário e de comemoração por encomenda, até bolo revelação.</p>
+        <div class="tags"><span>Aniversário</span><span>Revelação</span><span>Encomenda</span></div>
+        <a class="ask" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Quero%20encomendar%20um%20bolo." target="_blank" rel="noopener">Encomendar <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </article>
+      <article class="card reveal d3">
+        <div class="ill i4"><svg aria-hidden="true"><use href="#torta"/></svg></div>
+        <h3>Tortas e vitrine</h3>
+        <p>Tortas doces e a vitrine do dia, com fatias, brownies e doces de pote.</p>
+        <div class="tags"><span>Maracujá com chocolate</span><span>Fatias</span><span>Brownie</span></div>
+        <a class="ask" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20O%20que%20tem%20na%20vitrine%20hoje%3F" target="_blank" rel="noopener">Ver o que tem hoje <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </article>
+    </div>
+    <p class="note reveal"><svg aria-hidden="true"><use href="#info"/></svg>Na versão final, o cardápio entra com fotos, sabores e preços de vocês.</p>
+  </div>
+</section>
+
+<div class="feature">
+  <div class="wrap">
+    <div class="slice-wrap reveal" aria-hidden="true">
+      <svg viewBox="0 0 300 260">
+        <ellipse cx="150" cy="232" rx="120" ry="16" fill="#7B2C35" opacity=".12"/>
+        <ellipse cx="150" cy="222" rx="132" ry="22" fill="#fff"/>
+        <path d="M40 160L250 92v86L40 214z" fill="#F2D27A"/>
+        <path d="M40 160L250 92v20L40 180z" fill="#4A2A1F"/>
+        <path d="M40 180L250 112v24L40 202z" fill="#F7E6AE"/>
+        <path d="M40 202L250 136v42L40 214z" fill="#D9A55E"/>
+        <path d="M40 160L250 92 196 66 40 138z" fill="#5A3324"/>
+        <path d="M40 138v22" stroke="#3A1F15" stroke-width="2"/>
+        <path class="drop" d="M70 165c0 10 2 18 6 18s5-8 5-18z" fill="#4A2A1F"/>
+        <path class="drop" d="M150 139c0 8 2 14 5 14s4-6 4-14z" fill="#4A2A1F" style="animation-delay:-1.4s"/>
+        <g fill="#F2C94C"><circle cx="110" cy="122" r="7"/><circle cx="160" cy="104" r="6"/><circle cx="80" cy="136" r="5.5"/><circle cx="200" cy="90" r="5"/></g>
+        <g fill="#1F1209"><circle cx="110" cy="122" r="2.2"/><circle cx="160" cy="104" r="2"/><circle cx="80" cy="136" r="1.8"/><circle cx="200" cy="90" r="1.7"/></g>
+      </svg>
+    </div>
+    <div class="reveal d1">
+      <span class="kicker">Dito por cliente</span>
+      <blockquote style="margin-top:.8rem">“Tudo é excelente, mas a <span>torta de maracujá com chocolate</span> não tem igual no mundo!”</blockquote>
+      <cite>Avaliação no Google</cite>
+      <div class="cta"><a class="btn btn-wa" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Quero%20a%20torta%20de%20maracuj%C3%A1%20com%20chocolate." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero essa torta</a></div>
+    </div>
+  </div>
+</div>
+
+<section class="festa" id="festa">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">Encomendas de festa</span>
+      <h2>Festa sem dor de cabeça</h2>
+      <p style="color:var(--muted);font-size:1.05rem">Salgados, docinhos e bolo num pedido só. Você conta da festa, a loja monta com você e é só retirar no dia.</p>
+      <ol class="steps">
+        <li><div><b>Conte da sua festa</b><span>Data, quantas pessoas e o que não pode faltar.</span></div></li>
+        <li><div><b>Receba o orçamento</b><span>Sabores, quantidades e valores, tudo pelo WhatsApp.</span></div></li>
+        <li><div><b>Retire no dia</b><span>Tudo pronto na loja da Rua 29 de Outubro.</span></div></li>
+      </ol>
+    </div>
+    <form class="builder reveal d1" id="builder" onsubmit="return false">
+      <h3>Monte sua festa</h3>
+      <p>Escolha, ajuste e mande direto pro WhatsApp da loja.</p>
+      <span class="lbl" id="l-sal">Salgados</span>
+      <div class="opts" role="group" aria-labelledby="l-sal">
+        <label class="opt"><input type="checkbox" name="sal" value="coxinha" checked><span>Coxinha</span></label>
+        <label class="opt"><input type="checkbox" name="sal" value="bolinho de queijo" checked><span>Bolinho de queijo</span></label>
+        <label class="opt"><input type="checkbox" name="sal" value="kibe"><span>Kibe</span></label>
+        <label class="opt"><input type="checkbox" name="sal" value="mini hambúrguer"><span>Mini hambúrguer</span></label>
+      </div>
+      <span class="lbl" id="l-doce">Doces</span>
+      <div class="opts" role="group" aria-labelledby="l-doce">
+        <label class="opt"><input type="checkbox" name="doce" value="docinhos" checked><span>Docinhos</span></label>
+        <label class="opt"><input type="checkbox" name="doce" value="bolo"><span>Bolo</span></label>
+        <label class="opt"><input type="checkbox" name="doce" value="torta"><span>Torta</span></label>
+      </div>
+      <div class="row2">
+        <div><label class="lbl" for="pessoas">Quantas pessoas?</label>
+          <div class="stepper"><button type="button" data-step="-5" aria-label="Menos 5 pessoas">−</button><input id="pessoas" type="number" inputmode="numeric" min="5" max="500" value="30"><button type="button" data-step="5" aria-label="Mais 5 pessoas">+</button></div>
+        </div>
+        <div><label class="lbl" for="data">Pra quando?</label><input class="datef" id="data" type="date"></div>
+      </div>
+      <div class="preview" id="preview" aria-live="polite"></div>
+      <a class="btn btn-wa" id="send" href="https://wa.me/5511975909406" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+      <p class="fine">Preços sob consulta. Nada é cobrado por aqui.</p>
+    </form>
+  </div>
+</section>
+
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Avaliações</span>
+      <h2>Quem prova, indica de olhos fechados</h2>
+      <p>137 das 144 avaliações no Google são cinco estrelas.</p>
+    </div>
+    <div class="score-row">
+      <div class="score reveal" id="score">
+        <div class="big" data-count>4,9</div>
+        <div class="st">★★★★★</div>
+        <p><span data-count-int>144</span> avaliações</p>
+        <div class="bars" aria-hidden="true">
+          <div class="bar">5<i><b style="--w:95.1%"></b></i><em>137</em></div>
+          <div class="bar">4<i><b style="--w:.7%"></b></i><em>1</em></div>
+          <div class="bar">3<i><b style="--w:1.4%"></b></i><em>2</em></div>
+          <div class="bar">2<i><b style="--w:.7%"></b></i><em>1</em></div>
+          <div class="bar">1<i><b style="--w:2.1%"></b></i><em>3</em></div>
+        </div>
+        <span class="g"><svg aria-hidden="true"><use href="#google"/></svg>Google</span>
+      </div>
+      <div>
+        <div class="quotes">
+          <figure class="q reveal d1"><div class="st">★★★★★</div><p>Na festa foi um sucesso, só elogios para o bolo, doces e salgados. Festa sem dor de cabeça, agradando todo paladar!</p><small>Cliente no Google</small></figure>
+          <figure class="q reveal d2"><div class="st">★★★★★</div><p>Os docinhos e salgados gourmet são simplesmente maravilhosos. Sem dúvida, os melhores da região.</p><small>Cliente no Google</small></figure>
+          <figure class="q reveal d1"><div class="st">★★★★★</div><p>Encomendei um bolo revelação. Foram extremamente profissionais, discretos e cuidadosos em todos os detalhes.</p><small>Cliente no Google</small></figure>
+          <figure class="q reveal d2"><div class="st">★★★★★</div><p>Recomendo muito o kibe recheado e o mini hambúrguer, docinhos muito bons também!</p><small>Cliente no Google</small></figure>
+        </div>
+        <div class="topics reveal"><em>Mais citados:</em><span>salgados<b>35</b></span><span>doces<b>18</b></span><span>festa<b>8</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="loja">
+  <div class="wrap where">
+    <div>
+      <div class="head reveal" style="margin-bottom:1.6rem">
+        <span class="kicker">Loja</span>
+        <h2>Pertinho de você na Vila Matilde</h2>
+      </div>
+      <div class="info-row reveal"><svg aria-hidden="true"><use href="#pin"/></svg><div><strong>R. 29 de Outubro, 173A</strong><span>Vila Matilde, São Paulo, SP · 03510-000</span></div></div>
+      <div class="info-row reveal d1"><svg aria-hidden="true"><use href="#clock"/></svg><div>
+        <strong>Horário</strong>
+        <span class="now" id="now" hidden></span>
+        <ul class="hours" id="hours">
+          <li data-day="1"><span>Segunda</span><span>11h às 19h</span></li>
+          <li data-day="2"><span>Terça</span><span>11h às 19h</span></li>
+          <li data-day="3"><span>Quarta</span><span>11h às 19h</span></li>
+          <li data-day="4"><span>Quinta</span><span>11h às 19h</span></li>
+          <li data-day="5"><span>Sexta</span><span>11h às 19h</span></li>
+          <li data-day="6"><span>Sábado</span><span>11h às 19h</span></li>
+          <li data-day="0"><span>Domingo</span><span>Fechado</span></li>
+        </ul>
+      </div></div>
+      <div class="perks reveal d2"><span><svg aria-hidden="true"><use href="#bag"/></svg>Retirada na loja</span><span><svg aria-hidden="true"><use href="#truck"/></svg>Delivery pelo Keeta</span><span><svg aria-hidden="true"><use href="#party"/></svg>Encomendas de festa</span><span><svg aria-hidden="true"><use href="#access"/></svg>Entrada acessível</span></div>
+      <div class="cta reveal d3" style="margin-top:0">
+        <a class="btn btn-wa" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>(11) 97590-9406</a>
+      </div>
+    </div>
+    <div class="map reveal d1">
+      <iframe title="Mapa da Santo Coxinha Confeitaria" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Santo%20Coxinha%20confeitaria%2C%20R.%2029%20de%20Outubro%2C%20173A%2C%20Vila%20Matilde%2C%20S%C3%A3o%20Paulo&amp;ll=-23.5371989,-46.5332185&amp;z=16&amp;output=embed"></iframe>
+      <a class="btn btn-light btn-sm gm-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Santo%20Coxinha%20confeitaria%2C%20R.%2029%20de%20Outubro%2C%20173A%2C%20Vila%20Matilde%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gmaps"/></svg>Abrir no Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <svg class="seal-xl" aria-hidden="true"><use href="#seal"/></svg>
+      <div>
+        <h2>Bateu a vontade? <span>Que seja doce.</span></h2>
+        <p>Pedido do dia ou encomenda de festa, é só chamar no WhatsApp.</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+          <a class="btn btn-light" href="#festa">Montar minha festa</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a class="brand" href="#topo" aria-label="Voltar ao topo"><svg class="seal" aria-hidden="true"><use href="#seal"/></svg><span style="text-align:left"><b>Santo Coxinha</b><small>confeitaria</small></span></a>
+  Salgados, docinhos, bolos e tortas · R. 29 de Outubro, 173A, Vila Matilde, São Paulo, SP<br>
+  Prévia de demonstração feita por Gui, designer. Não é o site oficial.
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511975909406?text=Ol%C3%A1%2C%20Santo%20Coxinha!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.reveal');
+  function countUp(){
+    var n=document.querySelector('[data-count]'),m=document.querySelector('[data-count-int]');
+    if(!n||!m||reduce)return;
+    var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1300,1),e=1-Math.pow(1-p,3);
+      n.textContent=(4.9*e).toFixed(1).replace('.',',');m.textContent=Math.round(144*e);if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  }
+  if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');if(x.target.id==='score')countUp();io.unobserve(x.target);}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+/* horário de São Paulo: hoje e aberto agora */
+(function(){
+  var parts;
+  try{parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());}catch(e){return;}
+  var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},d,h=0,m=0;
+  parts.forEach(function(p){if(p.type==='weekday')d=map[p.value];if(p.type==='hour')h=+p.value%24;if(p.type==='minute')m=+p.value;});
+  if(d===undefined)return;
+  var li=document.querySelector('#hours li[data-day="'+d+'"]');if(li)li.classList.add('today');
+  var t=h*60+m,open=d!==0&&t>=660&&t<1140;
+  var msg;
+  if(open){msg='Aberto agora · fecha às 19h';}
+  else if(d!==0&&t<660){msg='Fechado agora · abre às 11h';}
+  else if(d===6||d===0){msg='Fechado agora · abre segunda às 11h';}
+  else{msg='Fechado agora · abre amanhã às 11h';}
+  var now=document.getElementById('now');now.textContent=msg;now.hidden=false;if(!open)now.classList.add('closed');
+  var chip=document.getElementById('open-chip');document.getElementById('open-txt').textContent=open?'Aberto agora':'Fechado agora';chip.hidden=false;if(!open)chip.classList.add('closed');
+})();
+
+/* monte sua festa */
+(function(){
+  var f=document.getElementById('builder');if(!f)return;
+  var pessoas=document.getElementById('pessoas'),data=document.getElementById('data'),prev=document.getElementById('preview'),send=document.getElementById('send');
+  var d=new Date();d.setDate(d.getDate()+7);data.min=new Date().toISOString().slice(0,10);
+  function list(name){return Array.prototype.slice.call(f.querySelectorAll('input[name="'+name+'"]:checked')).map(function(i){return i.value});}
+  function join(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];}
+  function fmt(v){if(!v)return '';var p=v.split('-');return p[2]+'/'+p[1];}
+  function update(){
+    var n=Math.max(5,Math.min(500,parseInt(pessoas.value,10)||30));
+    var s=list('sal'),dc=list('doce');
+    var txt='Olá, Santo Coxinha! Vim pela página e quero um orçamento de festa pra '+n+' pessoas'+(data.value?' no dia '+fmt(data.value):'')+'.';
+    if(s.length)txt+='\nSalgados: '+join(s)+'.';
+    if(dc.length)txt+='\nDoces: '+join(dc)+'.';
+    prev.textContent=txt;
+    send.href='https://wa.me/5511975909406?text='+encodeURIComponent(txt);
+  }
+  f.addEventListener('change',update);f.addEventListener('input',update);
+  f.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){var v=(parseInt(pessoas.value,10)||30)+parseInt(b.dataset.step,10);pessoas.value=Math.max(5,Math.min(500,v));update();});});
+  update();
+})();
+</script>
+</body>
+</html>
