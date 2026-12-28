@@ -90,7 +90,7 @@ h1 em path{stroke:var(--gold);stroke-width:3;fill:none;stroke-linecap:round;stro
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* sections */
-section{padding:96px 0}
+section{padding:96px 0;scroll-margin-top:60px}
 .eyebrow{font-family:var(--script);color:var(--gold);font-size:1.7rem;line-height:1}
 h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,4vw,3.1rem);line-height:1.08;margin:8px 0 14px}
 .sub{color:var(--muted);max-width:38rem;font-size:1.05rem}
@@ -110,7 +110,7 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,4vw,3.1rem);l
 /* gallery */
 .gal{background:linear-gradient(180deg,#fff, var(--pink-2))}
 .ggrid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
-.gi{position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;border:0;padding:0;background:#eee;box-shadow:0 14px 34px -22px rgba(45,34,38,.6)}
+.gi{font-family:inherit;color:inherit;position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;border:0;padding:0;background:#eee;box-shadow:0 14px 34px -22px rgba(45,34,38,.6)}
 .gi img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .gi:hover img{transform:scale(1.06)}
 .gi figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(255,255,255,.92);border-radius:14px;padding:10px 14px;font-weight:800;font-size:.95rem;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px;transform:translateY(6px);opacity:.96;transition:transform .3s}
@@ -127,7 +127,7 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,4vw,3.1rem);l
 .plan{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px;box-shadow:var(--sh)}
 .field{margin-bottom:22px}
-.field>label,.field>.lb{display:block;font-weight:800;font-size:.9rem;margin-bottom:10px}
+.field>label,.field>.lbl{display:block;font-weight:800;font-size:.9rem;margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:700 .9rem var(--sans);color:var(--muted);cursor:pointer;transition:all .2s}
 .chip:hover{border-color:var(--pink)}
@@ -311,7 +311,7 @@ footer .brand svg{width:42px;height:42px}
   <div class="wrap hgrid">
     <div>
       <span class="pill rv"><svg class="g" aria-hidden="true"><use href="#google"/></svg> 5,0 <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> 216 avaliações</span>
-      <h1 class="rv d1">Sua festa linda, <em>do seu jeito<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></em>, montada em casa.</h1>
+      <h1 class="rv d1">Sua festa linda, <em>do seu jeito<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></em>, montada por você.</h1>
       <p class="lead rv d2">Kits de decoração pegue e monte no Imirim, Zona Norte de São Paulo. Você escolhe o tema, retira na loja ou combina a entrega, e monta a mesa do jeitinho que imaginou.</p>
       <div class="cta rv d3">
         <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site e quero reservar um kit pegue e monte. A data da festa é:" href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Reservar pelo WhatsApp</a>
@@ -381,7 +381,7 @@ footer .brand svg{width:42px;height:42px}
         <p class="sub">Escolha o tema, a data e como prefere receber. A mensagem já vai certinha pro WhatsApp da Madu, sem precisar digitar tudo.</p>
       </div>
       <div class="card rv d1">
-        <div class="field"><span class="lb">Tema da festa</span>
+        <div class="field"><span class="lbl">Tema da festa</span>
           <div class="chips" id="chTema">
             <button type="button" class="chip" aria-pressed="true" data-v="Personagem infantil">Personagem infantil</button>
             <button type="button" class="chip" aria-pressed="false" data-v="Fundo do mar">Fundo do mar</button>
@@ -391,7 +391,7 @@ footer .brand svg{width:42px;height:42px}
         </div>
         <div class="field"><label for="inQual">Qual personagem ou ideia? <span style="font-weight:600;color:var(--muted)">(opcional)</span></label><input id="inQual" type="text" maxlength="60" placeholder="Ex.: dinossauros, flores, futebol"></div>
         <div class="field"><label for="inData">Data da festa</label><input id="inData" type="date"></div>
-        <div class="field"><span class="lb">Como prefere?</span>
+        <div class="field"><span class="lbl">Como prefere?</span>
           <div class="chips" id="chRec">
             <button type="button" class="chip" aria-pressed="true" data-v="retirar na loja">Retirar na loja</button>
             <button type="button" class="chip" aria-pressed="false" data-v="receber em casa (entrega)">Receber em casa</button>
