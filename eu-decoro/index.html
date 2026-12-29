@@ -105,7 +105,7 @@ h1 em path{fill:none;stroke:var(--gold);stroke-width:5;stroke-linecap:round;stro
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* sections */
-section{padding:96px 0}
+section{padding:96px 0;scroll-margin-top:60px}
 .eyebrow{font-family:var(--hand);font-size:1.6rem;color:var(--rose);line-height:1;display:block;margin-bottom:8px}
 h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3.8vw,2.9rem);line-height:1.1;letter-spacing:-.015em;color:var(--plum);max-width:17em}
 .sub{color:var(--muted);font-size:1.08rem;max-width:36em;margin-top:14px}
@@ -137,7 +137,8 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3.8vw,2.9rem);l
 .gi:hover img{transform:scale(1.07)}
 .gi figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-radius:14px;padding:10px 14px;font-weight:600;color:var(--plum);font-size:.95rem;display:flex;justify-content:space-between;align-items:center;gap:10px;transform:translateY(6px);opacity:.96;transition:transform .35s}
 .gi:hover figcaption{transform:translateY(0)}
-.gi figcaption small{font-weight:500;color:var(--muted);font-size:.8rem}
+.gi figcaption small{display:block;font-weight:500;color:var(--muted);font-size:.8rem;line-height:1.2}
+.gi figcaption .t{line-height:1.25}
 .gi figcaption span.z{width:30px;height:30px;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--rose);flex:none}
 .gi figcaption span.z svg{width:16px;height:16px}
 .gA{grid-row:span 2}
@@ -148,7 +149,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3.8vw,2.9rem);l
 .build{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
 .card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 26px 60px -40px rgba(74,37,69,.55)}
 .fld{margin-bottom:22px}
-.fld>label,.fld>.lb{display:block;font-weight:600;color:var(--plum);margin-bottom:10px}
+.fld>label,.fld>.flabel{display:block;font-weight:600;color:var(--plum);margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:.93rem;font-weight:500;color:var(--muted);transition:all .2s}
 .chip:hover{border-color:var(--lilac);color:var(--plum)}
@@ -393,10 +394,10 @@ footer.ft{border-top:1px solid var(--line);padding:30px 0 40px;font-size:.9rem;c
       <p class="sub">Algumas mesas montadas por clientes com os kits da Eu decoro!. Toque numa foto pra ampliar.</p>
     </div>
     <div class="ggrid">
-      <button class="gi gA rv d1" type="button"><img src="cereja.jpg" alt="Mesa com tema de cerejas em rosa e verde" loading="lazy" width="720" height="960"><figcaption>Cerejas<small>rosa e verde</small><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
-      <button class="gi gB rv d2" type="button"><img src="trinta.jpg" alt="Aniversário de 30 anos em preto e dourado" loading="lazy" width="1267" height="951"><figcaption>Aniversário de 30<small>preto e dourado</small><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
-      <button class="gi rv d3" type="button"><img src="polvo.jpg" alt="Arco de balões em tons pastel com painel de polvo" loading="lazy" width="720" height="458"><figcaption>Fundo do mar<small>balões pastel</small><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
-      <button class="gi rv d4" type="button"><img src="dino.jpg" alt="Mesa com tema de dinossauros e cilindros coloridos" loading="lazy" width="720" height="960" style="object-position:center 30%"><figcaption>Dinossauros<small>cores vivas</small><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gA rv d1" type="button"><img src="cereja.jpg" alt="Mesa com tema de cerejas em rosa e verde" loading="lazy" width="720" height="960"><figcaption><span class="t">Cerejas<small>rosa e verde</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gB rv d2" type="button"><img src="trinta.jpg" alt="Aniversário de 30 anos em preto e dourado" loading="lazy" width="1267" height="951" style="object-position:center 22%"><figcaption><span class="t">Aniversário de 30<small>preto e dourado</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi rv d3" type="button"><img src="polvo.jpg" alt="Arco de balões em tons pastel com painel de polvo" loading="lazy" width="720" height="458"><figcaption><span class="t">Fundo do mar<small>balões pastel</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi rv d4" type="button"><img src="dino.jpg" alt="Mesa com tema de dinossauros e cilindros coloridos" loading="lazy" width="720" height="960" style="object-position:center 30%"><figcaption><span class="t">Dinossauros<small>cores vivas</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
     </div>
     <p class="gcred">Fotos publicadas por clientes no perfil da Eu decoro! no Google.</p>
   </div>
@@ -410,7 +411,7 @@ footer.ft{border-top:1px solid var(--line);padding:30px 0 40px;font-size:.9rem;c
       <p class="sub">Escolha as opções e a mensagem ao lado se monta sozinha. É só tocar no botão pra enviar pra Ju no WhatsApp.</p>
       <div class="card" style="margin-top:28px">
         <div class="fld">
-          <span class="lb" id="lbOc">Qual a ocasião?</span>
+          <span class="flabel" id="lbOc">Qual a ocasião?</span>
           <div class="chips" id="chOc" role="group" aria-labelledby="lbOc">
             <button class="chip" type="button" aria-pressed="true" data-v="Aniversário infantil">Aniversário infantil</button>
             <button class="chip" type="button" aria-pressed="false" data-v="Aniversário adulto">Aniversário adulto</button>
@@ -547,7 +548,7 @@ footer.ft{border-top:1px solid var(--line);padding:30px 0 40px;font-size:.9rem;c
 
   // lightbox
   var items=[].slice.call(document.querySelectorAll('.gi')),lb=document.getElementById('lb'),img=document.getElementById('lbImg'),cap=document.getElementById('lbCap'),cur=0,last=null;
-  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector('img');img.src=im.src;img.alt=im.alt;cap.textContent=items[cur].querySelector('figcaption').firstChild.textContent.trim();}
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector('img');img.src=im.src;img.alt=im.alt;cap.textContent=items[cur].querySelector('figcaption .t').firstChild.textContent.trim();}
   function open(i){last=document.activeElement;show(i);lb.classList.add('on');document.getElementById('lbX').focus();}
   function close(){lb.classList.remove('on');if(last)last.focus();}
   items.forEach(function(b,i){b.addEventListener('click',function(){open(i)})});
