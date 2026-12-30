@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Confeitaria do Rocha | Bolos, doces e salgados no Grajaú</title>
+<meta name="description" content="Confeitaria do Rocha: salgados feitos no dia, bolos e doces pra festa na Rua São Sebastião da Grama, Grajaú. Nota 4,9 com 249 avaliações no Google. Encomende pelo WhatsApp.">
+<meta name="theme-color" content="#141010">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --preto:#141010; --preto-2:#211A18; --preto-3:#2E2421;
+  --rose:#C98B6B; --rose-l:#E8BBA2; --rose-d:#9E6447; --rose-bg:#F6E7DE;
+  --madeira:#8A5A3B; --creme:#FBF6F1; --creme-2:#F3E9E0; --tinta:#1E1715; --cinza:#6D5E58; --linha:#EADCD1;
+  --wa:#25D366; --wa-d:#128C7E;
+  --serif:'Playfair Display',Georgia,serif; --script:'Great Vibes',cursive; --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:24px; --sh:0 26px 56px -28px rgba(20,16,16,.6);
+  --grad:linear-gradient(120deg,#B8775A 0%,#E8BBA2 45%,#C98B6B 70%,#9E6447 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tinta);background:var(--creme);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16.5px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
+.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em;position:relative;z-index:60}
+.demo b{color:var(--rose-l)}
+.gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(20,16,16,.82);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid rgba(232,187,162,.12);transition:background .3s}
+header.sc{background:rgba(20,16,16,.95)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:18px;color:#fff}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mk{width:52px;height:52px;flex:none;transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.brand:hover .mk{transform:rotate(-12deg) scale(1.05)}
+.brand .tx{display:flex;flex-direction:column;line-height:1}
+.brand small{font-family:var(--serif);font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:#fff;opacity:.9}
+.brand b{font-family:var(--script);font-weight:400;font-size:36px;line-height:.9;margin-top:2px}
+.menu{display:flex;gap:28px;font-weight:500;font-size:15px;color:rgba(255,255,255,.78)}
+.menu a{position:relative;padding:4px 0;transition:color .25s}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:var(--rose-l);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.menu a:hover{color:#fff}.menu a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:15.5px;border-radius:999px;padding:14px 24px;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 30px -14px rgba(18,140,126,.85)}
+.btn-wa:hover{background:#1ebe5a;transform:translateY(-2px)}
+.btn-line{border:1.5px solid rgba(232,187,162,.5);color:#fff}
+.btn-line:hover{border-color:var(--rose-l);background:rgba(232,187,162,.08);transform:translateY(-2px)}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+
+/* hero */
+.hero{background:var(--preto);color:#fff;position:relative;overflow:hidden;padding:70px 0 96px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 20%,rgba(201,139,107,.28),transparent 55%),radial-gradient(ellipse at 0% 100%,rgba(138,90,59,.35),transparent 50%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(232,187,162,.16) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);pointer-events:none}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-l)}
+.kicker::before{content:"";width:34px;height:1.5px;background:var(--rose-l)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,70px);line-height:1.04;letter-spacing:-.01em;margin:22px 0 20px}
+h1 .sc{font-family:var(--script);font-weight:400;font-size:1.32em;line-height:.8;display:inline-block;padding-right:6px}
+.lead{font-size:clamp(17px,1.4vw,19px);color:rgba(255,255,255,.75);max-width:520px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 30px}
+.stats{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+.stat{display:flex;flex-direction:column}
+.stat b{font-family:var(--serif);font-size:38px;font-weight:600;line-height:1}
+.stat span{font-size:13.5px;color:rgba(255,255,255,.65);margin-top:4px;display:flex;align-items:center;gap:6px}
+.stat .st{display:inline-flex;color:#F4B400}.stat .st svg{width:13px;height:13px}
+.sep{width:1px;height:46px;background:rgba(232,187,162,.25)}
+
+.frame{position:relative;max-width:510px;margin-left:auto;width:100%;aspect-ratio:1/1.08}
+.f1{position:absolute;inset:0 14% 18% 0;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.9);border:1px solid rgba(232,187,162,.3)}
+.f1 img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1) translate(-2%,1%)}}
+.f2{position:absolute;right:0;bottom:0;width:50%;aspect-ratio:1;border-radius:26px;overflow:hidden;border:5px solid var(--preto);box-shadow:0 30px 60px -24px rgba(0,0,0,.9);animation:bob 7s ease-in-out infinite}
+.f2 img{width:100%;height:100%;object-fit:cover}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.ring{position:absolute;left:-26px;bottom:6%;width:128px;height:128px}
+.ring .spin{position:absolute;inset:0;animation:spin 20s linear infinite}
+.ring .mk{position:absolute;inset:20px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip-f{position:absolute;right:6%;top:-16px;background:#fff;color:var(--tinta);border-radius:16px;padding:10px 14px;font-size:13.5px;font-weight:600;box-shadow:var(--sh);display:flex;align-items:center;gap:8px;animation:pop .8s .9s both cubic-bezier(.3,1.5,.5,1)}
+.chip-f i{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.2);animation:blink 1.8s ease-in-out infinite}
+.chip-f.closed i{background:#EF4444;box-shadow:0 0 0 4px rgba(239,68,68,.2)}
+@keyframes blink{50%{opacity:.4}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+
+/* marquee */
+.mq{background:var(--grad);color:var(--preto);overflow:hidden;padding:15px 0;position:relative;z-index:2;margin-top:-1px}
+.track{display:flex;gap:40px;width:max-content;animation:tick 32s linear infinite;font-family:var(--serif);font-size:22px;font-weight:600;font-style:italic;white-space:nowrap;align-items:center}
+.track span{display:inline-flex;align-items:center;gap:40px}
+.track span::after{content:"✦";font-style:normal;font-size:15px;color:var(--preto-3)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:100px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-d)}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.01em;margin:12px 0 16px}
+h2 .sc{font-family:var(--script);font-weight:400;font-size:1.35em;color:var(--rose-d);line-height:.8}
+.sub{color:var(--cinza);max-width:600px;font-size:17.5px}
+.head{margin-bottom:46px}.head.c{text-align:center}.head.c .sub{margin-inline:auto}.head.c .eyebrow::after{content:"";width:28px;height:1.5px;background:currentColor}
+
+/* salgados */
+.sal{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.sal-ph{position:relative}
+.sal-ph .main{border-radius:30px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:1}
+.sal-ph .main img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.sal-ph:hover .main img{transform:scale(1.05)}
+.badge{position:absolute;right:-18px;top:28px;background:var(--preto);color:#fff;border-radius:22px;padding:18px 20px;box-shadow:var(--sh);text-align:center;border:1px solid rgba(232,187,162,.3)}
+.badge b{display:block;font-family:var(--serif);font-size:44px;line-height:1}
+.badge span{font-size:12.5px;color:rgba(255,255,255,.7);display:block;max-width:110px;line-height:1.3;margin-top:4px}
+.hl{display:grid;gap:14px;margin:28px 0 30px}
+.hl div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:16px 18px}
+.hl .ic{width:40px;height:40px;border-radius:12px;background:var(--rose-bg);color:var(--rose-d);display:grid;place-items:center;flex:none}
+.hl .ic svg{width:21px;height:21px}
+.hl p{font-size:15.5px;color:var(--cinza)}
+.hl p q{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--tinta);quotes:"\201C" "\201D"}
+
+/* festa */
+.festa{background:var(--preto);color:#fff;position:relative;overflow:hidden}
+.festa::before{content:"";position:absolute;right:-20%;top:-30%;width:70%;height:120%;background:radial-gradient(circle,rgba(201,139,107,.2),transparent 60%)}
+.festa h2{color:#fff}.festa h2 .sc{color:var(--rose-l)}
+.festa .sub{color:rgba(255,255,255,.72)}
+.festa .eyebrow{color:var(--rose-l)}
+.fgrid{position:relative;display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:center}
+.cakes{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:14px}
+.cakes figure{border-radius:22px;overflow:hidden;position:relative;border:1px solid rgba(232,187,162,.2)}
+.cakes figure:first-child{grid-column:span 2}
+.cakes img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.cakes figure:hover img{transform:scale(1.06)}
+.cakes figcaption{position:absolute;left:12px;bottom:12px;background:rgba(20,16,16,.7);backdrop-filter:blur(6px);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.voice{margin:26px 0 30px;padding:26px 28px;border-radius:24px;background:var(--preto-2);border:1px solid rgba(232,187,162,.18);position:relative}
+.voice::before{content:"\201C";position:absolute;left:18px;top:-30px;font-family:var(--serif);font-size:110px;line-height:1}
+.voice::before{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.voice p{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.9vw,23px);line-height:1.4}
+.voice footer{margin-top:12px;font-size:14px;color:rgba(255,255,255,.65);display:flex;align-items:center;gap:10px}
+.voice .st{display:inline-flex;color:#F4B400}.voice .st svg{width:14px;height:14px}
+.reply{margin-top:12px;padding-left:14px;border-left:2px solid var(--rose);font-size:14px;color:var(--rose-l)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:30px}
+.step{border:1px solid rgba(232,187,162,.2);border-radius:18px;padding:16px}
+.step b{display:block;font-family:var(--serif);font-size:26px;line-height:1}
+.step b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step span{font-size:14px;color:rgba(255,255,255,.75);display:block;margin-top:6px;line-height:1.35}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.gi{position:relative;border-radius:22px;overflow:hidden;background:#ddd;text-align:left;box-shadow:0 16px 34px -26px rgba(20,16,16,.9)}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.gi:hover img{transform:scale(1.07)}
+.gi figcaption{position:absolute;inset:auto 0 0 0;padding:42px 16px 14px;background:linear-gradient(180deg,rgba(20,16,16,0),rgba(20,16,16,.85));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.gi .t{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.15}
+.gi .t small{display:block;font-family:var(--sans);font-weight:500;font-size:12.5px;opacity:.85;margin-top:3px}
+.gi .z{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);display:grid;place-items:center;flex:none;transition:background .3s}
+.gi:hover .z{background:var(--rose)}
+.gi .z svg{width:16px;height:16px}
+.gA{grid-column:span 2;grid-row:span 2}.gB{grid-row:span 2}.gC{grid-column:span 2}
+
+/* monte */
+.build{background:#fff;border:1px solid var(--linha);border-radius:36px;padding:56px;box-shadow:var(--sh)}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:30px}
+.field{margin-bottom:22px}
+.field>label,.field>.lb2{display:block;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1.5px solid var(--linha);border-radius:999px;padding:9px 16px;font-size:15px;color:var(--tinta);background:var(--creme);transition:all .25s}
+.chip:hover{border-color:var(--rose)}
+.chip[aria-pressed="true"]{background:var(--preto);color:#fff;border-color:var(--preto);box-shadow:0 10px 22px -12px rgba(20,16,16,.7)}
+.chip[aria-pressed="true"]::before{content:"✓ ";color:var(--rose-l)}
+.inp{width:100%;background:var(--creme);border:1.5px solid var(--linha);border-radius:16px;padding:13px 16px;color:var(--tinta);font:inherit;font-size:16px}
+.inp:focus{outline:none;border-color:var(--rose);background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.phone{background:#ECE5DD;border-radius:30px;padding:16px;box-shadow:0 30px 60px -30px rgba(20,16,16,.7);position:sticky;top:100px}
+.phead{display:flex;align-items:center;gap:10px;background:#075E54;color:#fff;margin:-16px -16px 16px;padding:14px 16px;border-radius:30px 30px 0 0}
+.phead .av{width:40px;height:40px;border-radius:50%;flex:none}
+.phead b{display:block;font-size:15.5px;font-weight:700;line-height:1.2}
+.phead small{font-size:12px;opacity:.8}
+.bubble{background:#DCF8C6;border-radius:14px 4px 14px 14px;padding:12px 14px;font-size:15px;white-space:pre-wrap;margin-left:12%;box-shadow:0 1px 1px rgba(0,0,0,.08);min-height:120px}
+.bmeta{text-align:right;font-size:11.5px;color:#6b7c74;margin-top:4px}
+.send{margin-top:16px;width:100%}
+
+/* reviews */
+.rv-top{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;background:var(--preto);color:#fff;border-radius:30px;padding:34px 40px;margin-bottom:24px}
+.big{display:flex;align-items:center;gap:18px}
+.big .n{font-family:var(--serif);font-size:80px;font-weight:600;line-height:.9}
+.big .st{display:flex;color:#F4B400}.big .st svg{width:22px;height:22px}
+.big .g{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.7);font-size:14.5px;margin-top:6px}
+.big .g svg{width:20px;height:20px;background:#fff;border-radius:50%;padding:2px}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:14px 1fr 34px;gap:10px;align-items:center;font-size:13px;color:rgba(255,255,255,.7)}
+.bar i{display:block;height:8px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar b{display:block;height:100%;width:0;background:var(--grad);border-radius:9px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.topics span{background:var(--rose-bg);border-radius:999px;padding:6px 13px;font-size:13.5px;color:var(--rose-d);font-weight:500}
+.topics span b{color:var(--tinta);margin-left:4px}
+.qs{columns:3;column-gap:18px}
+.q{break-inside:avoid;background:#fff;border:1px solid var(--linha);border-radius:22px;padding:22px;margin-bottom:18px;transition:transform .3s,box-shadow .3s}
+.q:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.q .st{display:flex;color:#F4B400;margin-bottom:10px}.q .st svg{width:15px;height:15px}
+.q p{font-size:15.5px}
+.q footer{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--cinza)}
+.q .av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;flex:none}
+.q .rp{margin-top:12px;padding:10px 12px;background:var(--creme-2);border-radius:12px;font-size:13.5px;color:var(--cinza)}
+.q .rp b{color:var(--tinta);font-weight:600}
+
+/* visite */
+.vgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:36px}
+.vcard{background:#fff;border:1px solid var(--linha);border-radius:30px;padding:34px}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--linha)}
+.row:last-child{border-bottom:0}
+.row .ic{width:46px;height:46px;border-radius:14px;background:var(--preto);color:var(--rose-l);display:grid;place-items:center;flex:none}
+.row .ic svg{width:22px;height:22px}
+.row b{display:block;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);font-weight:700;margin-bottom:2px}
+.row p{font-size:16.5px}
+#openNow{display:inline-block;margin-left:8px;background:#DCFCE7;color:#15803D;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:0;text-transform:none;vertical-align:middle}
+#openNow.closed{background:#FEE2E2;color:#B91C1C}
+#hours{width:100%;border-collapse:collapse;margin-top:4px;font-size:15.5px}
+#hours td{padding:5px 0}
+#hours td:last-child{text-align:right;color:var(--cinza)}
+#hours tr.today td{font-weight:700;color:var(--rose-d)}
+#hours tr.today td:first-child::after{content:" · hoje";font-weight:500;font-size:13px}
+.note{font-size:13.5px;color:var(--cinza);margin-top:10px}
+.map{border-radius:30px;overflow:hidden;box-shadow:var(--sh);min-height:430px;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85)}
+
+/* final */
+.fin{position:relative;background:var(--preto);color:#fff;border-radius:40px;padding:76px 40px;text-align:center;overflow:hidden}
+.fin::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(201,139,107,.45),transparent 55%)}
+.fin>*{position:relative}
+.fin .mk{width:86px;height:86px;margin:0 auto 18px;animation:bob 6s ease-in-out infinite}
+.fin h2{color:#fff}.fin h2 .sc{color:var(--rose-l)}
+.fin p{color:rgba(255,255,255,.78);max-width:540px;margin:0 auto 28px;font-size:17.5px}
+footer.ft{padding:44px 0 110px;text-align:center;color:var(--cinza);font-size:14px}
+footer.ft .slogan{font-family:var(--script);font-size:30px;color:var(--rose-d);margin-bottom:8px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 16px 34px -12px rgba(18,140,126,.9);transition:transform .25s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:32px;height:32px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+
+.lb{position:fixed;inset:0;z-index:80;background:rgba(10,8,8,.93);display:none;align-items:center;justify-content:center;padding:60px 70px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.lb button{position:absolute;color:#fff;font-size:40px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.12);line-height:1}
+.lb button:hover{background:rgba(255,255,255,.25)}
+#lbX{top:18px;right:18px}#lbP{left:14px;top:50%;transform:translateY(-50%)}#lbN{right:14px;top:50%;transform:translateY(-50%)}
+#lbCap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-family:var(--serif);font-size:19px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .hgrid,.sal,.fgrid,.bgrid,.vgrid{grid-template-columns:1fr}
+  .frame{margin:10px auto 0;max-width:440px}
+  .phone{position:static}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .gC{grid-column:span 2}
+  .qs{columns:2}
+  .rv-top{grid-template-columns:1fr;gap:24px}
+  .build{padding:40px 24px}
+  .badge{right:10px}
+}
+@media (max-width:600px){
+  section{padding:74px 0}
+  .nav{height:68px}
+  .brand .mk{width:44px;height:44px}
+  .brand b{font-size:30px}.brand small{font-size:10px;letter-spacing:.26em}
+  .nav .btn span{display:none}.nav .btn{padding:11px}
+  .hero{padding:44px 0 74px}
+  .stats{gap:18px}.stat b{font-size:31px}
+  .ring{width:100px;height:100px;left:-8px}.ring .mk{inset:16px}
+  .steps{grid-template-columns:1fr}
+  .cakes{grid-template-rows:170px 150px}
+  .qs{columns:1}
+  .two{grid-template-columns:1fr}
+  .gal{grid-auto-rows:150px;gap:10px}
+  .gi .t{font-size:16.5px}
+  .rv-top{padding:28px 24px}.big .n{font-size:64px}
+  .fin{padding:56px 22px;border-radius:30px}
+  .lb{padding:60px 10px}
+  .vcard{padding:24px}
+  .badge{padding:14px 16px;top:16px}.badge b{font-size:36px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></symbol>
+  <symbol id="google" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5A8.5 8.5 0 1 1 21 12z"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.8 8 3 4.5 6.6 4.5c2.1 0 3.6 1.1 4.4 2.4.8-1.3 2.3-2.4 4.4-2.4 3.6 0 5.8 3.5 4.2 7.2C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="sparkle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B8775A"/><stop offset=".45" stop-color="#EDC3AA"/><stop offset=".75" stop-color="#C98B6B"/><stop offset="1" stop-color="#9E6447"/></linearGradient>
+  <symbol id="mark" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="49" fill="#141010"/>
+    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#rg)" stroke-width="2.6"/>
+    <circle cx="50" cy="50" r="40.5" fill="none" stroke="url(#rg)" stroke-width="1"/>
+    <path d="M33 30l2.2-6 2.6 4.2 2.4-6 2.4 6 2.6-4.2 2.2 6z" fill="url(#rg)"/>
+    <text x="40.5" y="63" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="600" font-size="38" fill="url(#rg)">R</text>
+    <path d="M55 46c0-5 4-8 7.5-8 4 0 7 3 7 7 0 .8-.1 1.4-.3 2H55.4c-.3-.3-.4-.7-.4-1z" fill="none" stroke="url(#rg)" stroke-width="1.8"/>
+    <path d="M56 49h13l-2 11h-9z" fill="none" stroke="url(#rg)" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M59.5 49l.8 11M62.5 49v11M65.5 49l-.8 11" stroke="url(#rg)" stroke-width="1"/>
+    <circle cx="62.5" cy="36" r="1.6" fill="url(#rg)"/>
+    <text x="50" y="76" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="600" font-size="6.6" letter-spacing="1.4" fill="#fff">CONFEITARIA DO</text>
+    <text x="50" y="88" text-anchor="middle" font-family="Great Vibes,cursive" font-size="13" fill="url(#rg)">Rocha</text>
+  </symbol>
+  <symbol id="fire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4 0-7-2.8-7-6.6 0-3.6 2.7-5.6 4-8.4.6 2 1.8 3 3 3.4C12.4 6.6 13.6 4.2 15 3c.2 3.2 4 5.6 4 11.4 0 3.8-3 6.6-7 6.6zM12 21c-1.7 0-3-1.2-3-2.8 0-1.8 1.5-2.6 2.2-4 .9 1.6 3.8 2 3.8 4 0 1.6-1.3 2.8-3 2.8z"/></symbol>
+  <symbol id="cake" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20V12a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8M3 20h18M4 15c2 1.5 3.5 1.5 5 0s3-1.5 5 0 3.5 1.5 6 0M12 10V6"/><circle cx="12" cy="4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM20 20v-1.5a3.5 3.5 0 0 0-2.5-3.35M15.5 4.15a3.5 3.5 0 0 1 0 6.7"/></symbol>
+</svg>
+
+<div class="demo">Prévia de demonstração feita por <b>Gui, designer</b>. Não é o site oficial da Confeitaria do Rocha.</div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Confeitaria do Rocha, início">
+      <svg class="mk" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="tx"><small>Confeitaria do</small><b class="gold">Rocha</b></span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#salgados">Salgados</a>
+      <a href="#festa">Bolos pra festa</a>
+      <a href="#vitrine">Vitrine</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visite">Como chegar</a>
+    </nav>
+    <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Confeitaria do Rocha e quero fazer uma encomenda." href="#"><svg aria-hidden="true"><use href="#wa"/></svg><span>Encomendar</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <span class="kicker rv">Bolos, doces &amp; salgados · Grajaú</span>
+      <h1 class="rv d1">Salgado feito no dia, bolo com a <span class="sc gold">cara da sua festa</span>.</h1>
+      <p class="lead rv d2">Na vitrine tem salgado feito no dia, bolo pra levar inteiro ou em fatia e doces pra completar a mesa. Encomenda pra aniversário é com a gente: é só chamar no WhatsApp.</p>
+      <div class="ctas rv d3">
+        <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Confeitaria do Rocha e quero fazer uma encomenda." href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar pelo WhatsApp</a>
+        <a class="btn btn-line" href="#vitrine">Ver a vitrine</a>
+      </div>
+      <div class="stats rv d4">
+        <div class="stat"><b>4,9</b><span><span class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>no Google</span></div>
+        <div class="sep"></div>
+        <div class="stat"><b data-count="249">249</b><span>avaliações</span></div>
+        <div class="sep"></div>
+        <div class="stat"><b data-count="241">241</b><span>com 5 estrelas</span></div>
+      </div>
+    </div>
+    <div class="frame rv d2">
+      <div class="f1"><img src="fachada.jpg" alt="Fachada de madeira da Confeitaria do Rocha com a placa e a varanda com mesinhas" width="1100" height="952"></div>
+      <div class="f2"><img src="salgados.jpg" alt="Estufa cheia de salgados fritos e assados" width="990" height="950"></div>
+      <div class="ring" aria-hidden="true">
+        <svg class="spin" viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs><text font-family="Manrope" font-weight="700" font-size="10.5" letter-spacing="2.6" fill="#E8BBA2"><textPath href="#circ">O MELHOR SABOR DA REGIÃO ✦ O MELHOR SABOR DA REGIÃO ✦ </textPath></text></svg>
+        <svg class="mk"><use href="#mark"/></svg>
+      </div>
+      <div class="chip-f" id="liveChip" hidden><i></i><span id="liveTxt"></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="track" id="track"><span>Salgados feitos no dia</span><span>Bolos de aniversário</span><span>Doces</span><span>Encomendas pra festa</span><span>Bolo em fatia</span><span>Grajaú · Zona Sul</span></div></div>
+
+<section id="salgados">
+  <div class="wrap sal">
+    <div class="sal-ph rv">
+      <div class="main"><img src="salgados.jpg" alt="Salgados fritos e assados na estufa da confeitaria" loading="lazy" width="990" height="950"></div>
+      <div class="badge"><b data-count="75">0</b><span>avaliações falam dos salgados</span></div>
+    </div>
+    <div>
+      <span class="eyebrow rv">O mais elogiado</span>
+      <h2 class="rv d1">Salgado <span class="sc">fresquinho</span>, do jeito que tem que ser</h2>
+      <p class="sub rv d2">É o assunto que mais aparece nas avaliações: salgado feito no dia, saindo da estufa. Pra comer na hora, levar pra casa ou encomendar pra festa.</p>
+      <div class="hl">
+        <div class="rv d2"><span class="ic"><svg aria-hidden="true"><use href="#fire"/></svg></span><p><q>Tudo muito gostoso, salgados feito no dia, doces e bolos deliciosos.</q><br>Destaque das avaliações no Google</p></div>
+        <div class="rv d3"><span class="ic"><svg aria-hidden="true"><use href="#heart"/></svg></span><p><q>Amo as coxinhas muito suculenta e saborosa…</q><br>Lilian A. D., no Google</p></div>
+      </div>
+      <a class="btn btn-wa wa-link rv d4" data-msg="Olá! Vim pelo site da Confeitaria do Rocha e quero encomendar salgados. Como funciona?" href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar salgados</a>
+    </div>
+  </div>
+</section>
+
+<section class="festa" id="festa">
+  <div class="wrap fgrid">
+    <div class="cakes rv">
+      <figure><img src="bolo-borboletas.jpg" alt="Bolo retangular branco com flores de chantilly, confeitos coloridos e borboletas azuis" loading="lazy" width="1100" height="703"><figcaption>Bolo de festa</figcaption></figure>
+      <figure><img src="bolo-cookies.jpg" alt="Bolo branco com suspiros e biscoitos de chocolate por cima" loading="lazy" width="930" height="706"><figcaption>Com biscoito</figcaption></figure>
+      <figure><img src="vitrine-bolos.jpg" alt="Vitrine com bolos inteiros e fatias" loading="lazy" width="1100" height="1064"><figcaption>Na vitrine</figcaption></figure>
+    </div>
+    <div>
+      <span class="eyebrow rv">Aniversário chegando?</span>
+      <h2 class="rv d1">Bolo pra festa, <span class="sc">até em cima da hora</span></h2>
+      <p class="sub rv d2">Conte o tema, a data e quantas pessoas vão. A confeitaria monta o bolo e passa o valor pelo WhatsApp.</p>
+      <div class="voice rv d2">
+        <p>Tive que encomendar o bolo de última hora porque meu antigo confeiteiro me deixou na mão e me salvaram muito!! Fora o sabor do bolo que estava maravilhoso!</p>
+        <footer><span class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>Sabrina O., no Google</footer>
+        <div class="reply">Resposta da confeitaria: "Amei fazer seu bolo!"</div>
+      </div>
+      <div class="steps rv d3">
+        <div class="step"><b>1</b><span>Chame no WhatsApp com a data da festa</span></div>
+        <div class="step"><b>2</b><span>Conte o tema, o sabor e quantas pessoas</span></div>
+        <div class="step"><b>3</b><span>Combine o valor e a retirada</span></div>
+      </div>
+      <a class="btn btn-wa wa-link rv d4" href="#encomenda" data-skip="1"><svg aria-hidden="true"><use href="#wa"/></svg>Montar meu pedido</a>
+    </div>
+  </div>
+</section>
+
+<section id="vitrine">
+  <div class="wrap">
+    <div class="head c">
+      <span class="eyebrow rv">Fotos de clientes</span>
+      <h2 class="rv d1">Uma volta <span class="sc">pela vitrine</span></h2>
+      <p class="sub rv d2">Tudo isso foi fotografado por quem passou por lá. Toque numa foto pra ver maior.</p>
+    </div>
+    <div class="gal">
+      <button class="gi gA rv" type="button"><img src="vitrine-bolos.jpg" alt="Vitrine com bolos inteiros, fatia de chocolate e doces no pote" loading="lazy" width="1100" height="1064"><figcaption><span class="t">Vitrine de bolos<small>inteiros e em fatia</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gB rv d1" type="button"><img src="morangos.jpg" alt="Morangos cobertos com calda vermelha brilhante em forminhas" loading="lazy" width="700" height="911"><figcaption><span class="t">Doces de morango<small>na forminha</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gB rv d2" type="button"><img src="tortas-pote.jpg" alt="Doces no pote com banana, doce de leite e chantilly, e outro de chocolate" loading="lazy" width="867" height="911"><figcaption><span class="t">Doces no pote<small>pra levar</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gC rv d1" type="button"><img src="fachada.jpg" alt="Fachada de madeira da confeitaria com varanda e mesinhas" loading="lazy" width="1100" height="952" style="object-position:center 35%"><figcaption><span class="t">A loja<small>com varanda e mesinhas</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+      <button class="gi gC rv d2" type="button"><img src="bolo-borboletas.jpg" alt="Bolo branco com flores de chantilly e borboletas azuis" loading="lazy" width="1100" height="703"><figcaption><span class="t">Bolo de festa<small>flores e borboletas</small></span><span class="z"><svg aria-hidden="true"><use href="#zoom"/></svg></span></figcaption></button>
+    </div>
+  </div>
+</section>
+
+<section id="encomenda" style="padding-top:10px">
+  <div class="wrap">
+    <div class="build rv">
+      <span class="eyebrow">Encomenda em 1 minuto</span>
+      <h2>Monte seu pedido <span class="sc">e mande no Zap</span></h2>
+      <p class="sub">Marque o que precisa e a mensagem sai pronta. Sabores, quantidades e valor você combina direto com a confeitaria.</p>
+      <div class="bgrid">
+        <div>
+          <div class="field">
+            <span class="lb2">O que vai querer?</span>
+            <div class="chips" id="chItems" role="group" aria-label="Itens da encomenda">
+              <button class="chip" type="button" aria-pressed="true" data-v="Bolo de aniversário">Bolo de aniversário</button>
+              <button class="chip" type="button" aria-pressed="true" data-v="Salgados">Salgados</button>
+              <button class="chip" type="button" aria-pressed="false" data-v="Doces">Doces</button>
+            </div>
+          </div>
+          <div class="field"><label for="inTema">Tema ou ideia do bolo</label><input class="inp" id="inTema" type="text" placeholder="Ex.: branco com flores, cores azul e dourado"></div>
+          <div class="two">
+            <div class="field"><label for="inData">Data da festa</label><input class="inp" id="inData" type="date"></div>
+            <div class="field"><label for="inPes">Quantas pessoas?</label><input class="inp" id="inPes" type="number" min="1" placeholder="Ex.: 30"></div>
+          </div>
+          <div class="field"><label for="inNome">Seu nome</label><input class="inp" id="inNome" type="text" placeholder="Como podemos te chamar?" autocomplete="given-name"></div>
+        </div>
+        <div class="phone" aria-live="polite">
+          <div class="phead"><svg class="av" aria-hidden="true"><use href="#mark"/></svg><span><b>Confeitaria do Rocha</b><small>(11) 98249-6084</small></span></div>
+          <div class="bubble" id="bubble"></div>
+          <div class="bmeta">agora ✓✓</div>
+          <a class="btn btn-wa send" id="send" target="_blank" rel="noopener" href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" style="background:var(--creme-2)">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv">Avaliações do Google</span>
+      <h2 class="rv d1">Quem prova, <span class="sc">indica</span></h2>
+    </div>
+    <div class="rv-top rv">
+      <div class="big"><span class="n">4,9</span><div><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><div class="g"><svg aria-hidden="true"><use href="#google"/></svg>249 avaliações</div></div></div>
+      <div class="bars">
+        <div class="bar"><span>5</span><i><b data-w="96.8"></b></i><span>241</span></div>
+        <div class="bar"><span>4</span><i><b data-w="0.8"></b></i><span>2</span></div>
+        <div class="bar"><span>3</span><i><b data-w="1.2"></b></i><span>3</span></div>
+        <div class="bar"><span>2</span><i><b data-w="0.4"></b></i><span>1</span></div>
+        <div class="bar"><span>1</span><i><b data-w="0.8"></b></i><span>2</span></div>
+      </div>
+    </div>
+    <div class="topics rv"><span>salgados<b>75</b></span><span>doces<b>22</b></span><span>preço<b>7</b></span><span>festa<b>6</b></span><span>equipe<b>6</b></span><span>recheio<b>5</b></span><span>ambiente<b>5</b></span></div>
+    <div class="qs">
+      <article class="q rv"><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>Um ótimo atendimento, funcionários super simpáticos! O bolo é uma delícia! E os salgados maravilhosos! Amei!</p><footer><span class="av" style="background:#141010">V</span>Vitoria P.</footer></article>
+      <article class="q rv d1"><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>Amei tudo! Os salgados estavam deliciosos e o bolo estava maravilhoso, tudo muito fresquinho e caprichado. Além disso, o atendimento foi ótimo. Com certeza vou pedir novamente e super indico! ❤️</p><footer><span class="av" style="background:#9E6447">F</span>Fernanda N.</footer><div class="rp"><b>Resposta da confeitaria:</b> Obrigado mesmo, vocês clientes arrasam!</div></article>
+      <article class="q rv d2"><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>Loja maravilhosa! Os donos são incríveis e bem atenciosos assim como os colaboradores! Sobre os produtos... sou viciada, todos de muita qualidade e frescos.</p><footer><span class="av" style="background:#8A5A3B">L</span>Lilian A. D.</footer></article>
+      <article class="q rv d1"><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>Bolo muito gostoso e molhadinho, venho aqui há anos 💖 super recomendo</p><footer><span class="av" style="background:#C98B6B">C</span>Clara C.</footer><div class="rp"><b>Resposta da confeitaria:</b> Nota 10 pra vocês!</div></article>
+      <article class="q rv d2"><div class="st"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>Organizado, salgados muito bom, bolo de morango top, parabéns…</p><footer><span class="av" style="background:#2E2421">G</span>Destaque do Google</footer></article>
+    </div>
+  </div>
+</section>
+
+<section id="visite">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv">Passa lá</span>
+      <h2 class="rv d1">Pertinho da <span class="sc">Av. Dona Belmira Marin</span></h2>
+    </div>
+    <div class="vgrid">
+      <div class="vcard rv">
+        <div class="row"><span class="ic"><svg aria-hidden="true"><use href="#pin"/></svg></span><div><b>Endereço</b><p>R. São Sebastião da Grama, 2 · Grajaú<br>São Paulo, SP · 04840-700</p></div></div>
+        <div class="row"><span class="ic"><svg aria-hidden="true"><use href="#clock"/></svg></span><div style="flex:1"><b>Horário <span id="openNow" hidden></span></b>
+          <table id="hours"><tbody>
+            <tr data-d="1"><td>Segunda</td><td>10h às 19h</td></tr>
+            <tr data-d="2"><td>Terça</td><td>10h às 19h</td></tr>
+            <tr data-d="3"><td>Quarta</td><td>10h às 19h</td></tr>
+            <tr data-d="4"><td>Quinta</td><td>10h às 19h</td></tr>
+            <tr data-d="5"><td>Sexta</td><td>10h às 19h</td></tr>
+            <tr data-d="6"><td>Sábado</td><td>10h às 18h</td></tr>
+            <tr data-d="0"><td>Domingo</td><td>10h às 14h</td></tr>
+          </tbody></table>
+          <p class="note">Em feriados o horário pode mudar. Na dúvida, chama no WhatsApp.</p>
+        </div></div>
+        <div class="row"><span class="ic"><svg aria-hidden="true"><use href="#wa"/></svg></span><div><b>WhatsApp</b><p><a class="wa-link" data-msg="Olá! Vim pelo site da Confeitaria do Rocha." href="#">(11) 98249-6084</a></p></div></div>
+      </div>
+      <div class="map rv d1"><iframe title="Mapa da Confeitaria do Rocha no Grajaú" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+S%C3%A3o+Sebasti%C3%A3o+da+Grama,+2+-+Graja%C3%BA,+S%C3%A3o+Paulo+-+SP,+04840-700&amp;z=16&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="fin rv">
+      <svg class="mk" aria-hidden="true"><use href="#mark"/></svg>
+      <h2>Tem festa chegando? <span class="sc">Bora encomendar.</span></h2>
+      <p>Manda a data e o que você precisa. A confeitaria responde direto no WhatsApp.</p>
+      <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Confeitaria do Rocha e quero fazer uma encomenda." href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="slogan">O melhor sabor da região!</div>
+  <p>Confeitaria do Rocha · Bolos, doces e salgados · R. São Sebastião da Grama, 2, Grajaú, São Paulo</p>
+  <p style="margin-top:6px;font-size:13px">Prévia de demonstração feita por Gui, designer. Não é o site oficial da Confeitaria do Rocha. Fotos de clientes publicadas no Google.</p>
+</footer>
+
+<a class="fab wa-link" data-msg="Olá! Vim pelo site da Confeitaria do Rocha e quero fazer uma encomenda." href="#" aria-label="Chamar a Confeitaria do Rocha no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button id="lbX" type="button" aria-label="Fechar">×</button>
+  <button id="lbP" type="button" aria-label="Foto anterior">‹</button>
+  <img id="lbImg" alt="">
+  <button id="lbN" type="button" aria-label="Próxima foto">›</button>
+  <p id="lbCap"></p>
+</div>
+
+<script>
+(function(){
+  var PHONE='5511982496084';
+  function wa(msg){return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);}
+  document.querySelectorAll('.wa-link').forEach(function(a){if(a.dataset.skip)return;a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener';});
+
+  var hd=document.getElementById('top');
+  addEventListener('scroll',function(){hd.classList.toggle('sc',scrollY>10)},{passive:true});
+  var t=document.getElementById('track'); t.innerHTML+=t.innerHTML;
+
+  function count(el){var to=+el.dataset.count,st=null;function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1300,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+  var els=document.querySelectorAll('.rv');
+  function extra(x){x.querySelectorAll('.bar b').forEach(function(b){b.style.width=Math.max(+b.dataset.w,+b.dataset.w>0?1.5:0)+'%'});x.querySelectorAll('[data-count]').forEach(count);}
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');extra(e);});}
+  else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');extra(x.target);io.unobserve(x.target);}})},{threshold:.14,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)});}
+
+  // lightbox
+  var items=[].slice.call(document.querySelectorAll('.gi')),lb=document.getElementById('lb'),img=document.getElementById('lbImg'),cap=document.getElementById('lbCap'),cur=0,last=null;
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector('img');img.src=im.src;img.alt=im.alt;cap.textContent=items[cur].querySelector('figcaption .t').firstChild.textContent.trim();}
+  function open(i){last=document.activeElement;show(i);lb.classList.add('on');document.getElementById('lbX').focus();}
+  function close(){lb.classList.remove('on');if(last)last.focus();}
+  items.forEach(function(b,i){b.addEventListener('click',function(){open(i)})});
+  document.getElementById('lbX').onclick=close;
+  document.getElementById('lbP').onclick=function(){show(cur-1)};
+  document.getElementById('lbN').onclick=function(){show(cur+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+
+  // monte seu pedido
+  var gi=document.getElementById('chItems');
+  var inTema=document.getElementById('inTema'),inData=document.getElementById('inData'),inPes=document.getElementById('inPes'),inNome=document.getElementById('inNome'),bub=document.getElementById('bubble'),send=document.getElementById('send');
+  gi.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')==='true';if(on&&gi.querySelectorAll('[aria-pressed="true"]').length===1)return;b.setAttribute('aria-pressed',on?'false':'true');render();});});
+  function fmt(v){if(!v)return 'ainda vou definir';var p=v.split('-');return p[2]+'/'+p[1]+'/'+p[0];}
+  function render(){
+    var its=[].map.call(gi.querySelectorAll('[aria-pressed="true"]'),function(b){return b.dataset.v});
+    var n=inNome.value.trim(),tm=inTema.value.trim(),pe=inPes.value.trim();
+    var msg='Olá! '+(n?'Aqui é '+n+'. ':'')+'Vim pelo site da Confeitaria do Rocha e quero fazer uma encomenda.\n\n• Quero: '+its.join(', ')+(its.indexOf('Bolo de aniversário')>-1?'\n• Tema do bolo: '+(tm||'quero sugestões'):'')+'\n• Data da festa: '+fmt(inData.value)+(pe?'\n• Pessoas: '+pe:'')+'\n\nPode me passar as opções e os valores?';
+    bub.textContent=msg;send.href=wa(msg);
+  }
+  try{var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));inData.min=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');}catch(e){}
+  [inTema,inData,inPes,inNome].forEach(function(i){i.addEventListener('input',render)});
+  render();
+
+  // aberto agora (horário de São Paulo)
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var get=function(t){return p.find(function(x){return x.type===t}).value};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday')),mins=(+get('hour')%24)*60+(+get('minute'));
+    var S={1:[[600,1140]],2:[[600,1140]],3:[[600,1140]],4:[[600,1140]],5:[[600,1140]],6:[[600,1080]],0:[[600,840]]};
+    var isOpen=(S[d]||[]).some(function(r){return mins>=r[0]&&mins<r[1]});
+    var o=document.getElementById('openNow');o.textContent=isOpen?'Aberto agora':'Fechado agora';if(!isOpen)o.classList.add('closed');o.hidden=false;
+    var c=document.getElementById('liveChip');document.getElementById('liveTxt').textContent=isOpen?'Aberto agora':'Fechado agora';if(!isOpen)c.classList.add('closed');c.hidden=false;
+    var tr=document.querySelector('#hours tr[data-d="'+d+'"]');if(tr)tr.classList.add('today');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
